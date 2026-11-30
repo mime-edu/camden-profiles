@@ -212,15 +212,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 158,
+            "pupilsNum": 168,
             "ethnicGroupsNum": 4,
             "languagesNum": 6,
-            "SENDPercent": 17.7,
-            "BMEPercent": 65.8,
+            "SENDPercent": 13.7,
+            "BMEPercent": 74.4,
             "disadvantagedPupilsPercent": 12.8,
-            "englishAdditionalLangPercent": 36.1,
-            "absencePercent": 3.9,
-            "persistentAbsenteesPercent": 6.2,
+            "englishAdditionalLangPercent": 38.1,
+            "absencePercent": 4.1,
+            "persistentAbsenteesPercent": 6.9,
             "specificLanguages": [
                 "Hebrew",
                 "Russian",
@@ -516,15 +516,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 1218,
+            "pupilsNum": 1252,
             "ethnicGroupsNum": 15,
             "languagesNum": 13,
-            "SENDPercent": 26.2,
-            "BMEPercent": 49.3,
+            "SENDPercent": 29.6,
+            "BMEPercent": 45.4,
             "disadvantagedPupilsPercent": 38.8,
-            "englishAdditionalLangPercent": 21.3,
-            "absencePercent": 8.6,
-            "persistentAbsenteesPercent": 27.4,
+            "englishAdditionalLangPercent": 19.2,
+            "absencePercent": 8.1,
+            "persistentAbsenteesPercent": 22.9,
             "specificLanguages": [
                 "English",
                 "Somali",
@@ -565,8 +565,8 @@
             ],
             "qualifiedTeachersPercent": 96,
             "pupilAdultRatio": 8.8,
-            "financialReserves": "\u00a3276,500",
-            "changeYearReserves": "-\u00a3262,700"
+            "financialReserves": "\u00a3381,900",
+            "changeYearReserves": "\u00a3105,400"
         },
         "curriculum": {
             "curriculumAim": "<p>We have a great core offer: we're known for creativity, but academic subjects underpin this, and children here do really well at English, maths and science. We are rightly known for our arts curriculum: everyone does dance, music, drama, technology and art, and everyone attends workshops led by our resident orchestra, the OAE.</p>\n\n<p>We have some great opportunities: you can study both Spanish and French if you want. Everyone does Latin for three years which supports literacy. We do loads of PE and sports activities. We run Duke of Edinburgh.</p>\n\n<p>At GCSE, you can choose one more subject than most schools, and you can do psychology, sociology, film studies, dance, classical civilisation, as well as everything that you studied in KS3. Homework is always meaningful, and students are supported to complete it if they are struggling. Our library is one of our favourite places. Come and have a look!</p><p><a href=\"https://www.aclandburghley.camden.sch.uk/Curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -643,12 +643,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024285_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024285_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 49.7 means Acland Burghley pupils averaged just below a grade 5 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 55.2 means Acland Burghley pupils averaged between a grade 5 and a grade 6 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024285_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024285_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -865,15 +865,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 278,
+            "pupilsNum": 269,
             "ethnicGroupsNum": null,
             "languagesNum": null,
-            "SENDPercent": 24.5,
-            "BMEPercent": 94.6,
+            "SENDPercent": 27.9,
+            "BMEPercent": 98.9,
             "disadvantagedPupilsPercent": 58.2,
-            "englishAdditionalLangPercent": 83.8,
+            "englishAdditionalLangPercent": 78.4,
             "absencePercent": 5.5,
-            "persistentAbsenteesPercent": 17.0,
+            "persistentAbsenteesPercent": 19.6,
             "specificLanguages": [
                 ""
             ],
@@ -888,8 +888,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 7.8,
-            "financialReserves": "\u00a3631,800",
-            "changeYearReserves": "\u00a3328,700"
+            "financialReserves": "\u00a3339,100",
+            "changeYearReserves": "-\u00a3292,700"
         },
         "curriculum": {
             "curriculumAim": "<p>The intention of our curriculum is to inspire pupils, broaden their horizons, take them out of the classroom and open their eyes to a wide range of opportunities and experiences.</p>\n<p>All whilst ensuring that they develop very strong skills in English, Mathematics and Science.</p><p><a href=\"https://www.argyle.camden.sch.uk/page/?title=Our+Curriculum&pid=9\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -1161,15 +1161,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 288,
+            "pupilsNum": 282,
             "ethnicGroupsNum": 12,
             "languagesNum": 8,
-            "SENDPercent": 27.1,
-            "BMEPercent": 85.1,
+            "SENDPercent": 28.0,
+            "BMEPercent": 85.8,
             "disadvantagedPupilsPercent": 64.3,
-            "englishAdditionalLangPercent": 56.3,
-            "absencePercent": 7.8,
-            "persistentAbsenteesPercent": 25.8,
+            "englishAdditionalLangPercent": 58.9,
+            "absencePercent": 7.3,
+            "persistentAbsenteesPercent": 21.9,
             "specificLanguages": [
                 "Arabic",
                 "Bengali",
@@ -1195,15 +1195,14 @@
                 "Black Somali"
             ],
             "specificSEND": [
-                "Specific learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 8.0,
-            "financialReserves": "-\u00a36,900",
-            "changeYearReserves": "-\u00a3116,600"
+            "financialReserves": "-\u00a339,300",
+            "changeYearReserves": "-\u00a332,500"
         },
         "curriculum": {
             "curriculumAim": "<p>The key aims of Brecknock Primary\u2019s curriculum are to inspire confidence, creativity, and academic excellence in all students. We provide a broad, engaging curriculum that fosters intellectual growth while promoting respect for others, the environment, and children\u2019s rights. It promotes deep understanding of knowledge, skills and critical thinking, all underpinned by developing children\u2019s oracy skills.</p>\n<br>\n\n<p>There is a strong emphasis on ethical purpose, through a global lens, with learning leading to collective action projects in our community. Our approach encourages personal development, emotional wellbeing, and social responsibility, ensuring students are well-prepared for life and future challenges. By nurturing curiosity, resilience, and a love for learning, we aim to equip students with the skills and knowledge needed to contribute positively to society.</p>\n<br>\n\n<p>At Brecknock, we believe in empowering every child to reach their full potential in a supportive, inclusive environment.</p><p><a href=\"https://www.brecknock.camden.sch.uk/learning/curriculum-intent/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -1463,15 +1462,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 394,
+            "pupilsNum": 372,
             "ethnicGroupsNum": 10,
             "languagesNum": 7,
-            "SENDPercent": 20.6,
+            "SENDPercent": 19.9,
             "BMEPercent": 53.8,
             "disadvantagedPupilsPercent": 29.1,
-            "englishAdditionalLangPercent": 17.5,
-            "absencePercent": 6.6,
-            "persistentAbsenteesPercent": 18.2,
+            "englishAdditionalLangPercent": 18.8,
+            "absencePercent": 7.0,
+            "persistentAbsenteesPercent": 20.8,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -1501,8 +1500,8 @@
             ],
             "qualifiedTeachersPercent": 95,
             "pupilAdultRatio": 9.7,
-            "financialReserves": "-\u00a376,700",
-            "changeYearReserves": "-\u00a3192,400"
+            "financialReserves": "-\u00a3155,800",
+            "changeYearReserves": "-\u00a379,200"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is designed to cultivate creative, curious, and critical thinkers who are compassionate, knowledgeable, and engaged in their learning and the world around them. We focus on developing well-rounded learners by fostering creativity, curiosity, critical thinking, and care.</p><br>\n\n<p>Our curriculum includes enriching programs such as Forest School, Philosophy for Children, and an Artist in Residence, offering hands-on learning and creative expression. We also emphasize oracy skills, debate, and project-based learning to build confidence and communication. With a knowledge-rich and inclusive approach, we support all students, nurturing their unique strengths while fostering a love of learning. Through strong partnerships with external organizations, we broaden horizons and inspire aspirations, preparing children to be resilient, confident, and caring individuals ready for the future.</p><br>\n\n<p>In Maths, we use creative approaches such as problem-solving challenges, interactive games, and puzzles to deepen understanding. We incorporate real-world scenarios to make abstract concepts more relatable, fostering critical thinking and a love for problem-solving. Maths lessons often include collaborative group work, where students tackle tasks in dynamic, creative ways, encouraging peer learning and engagement.</p><br>\n\n<p>In English, we utilize a range of imaginative strategies, such as immersive storytelling, role-play, and drama to bring texts to life. Our literacy curriculum is enriched with creative writing tasks, debates, and class discussions. We also integrate visual arts and multimedia projects to support writing, allowing students to express ideas through different mediums and boosting their confidence as communicators.</p><br>\n\n<p>At Brookfield Primary, we use a knowledge-rich approach to the humanities that ensures children not only remember more but also engage deeply with the content. Our curriculum is carefully sequenced to build on prior knowledge, helping students make connections across topics and remember key facts and concepts. By focusing on a deep understanding of historical events, geographical concepts, and cultural studies, we encourage students to ask richer, more thoughtful questions. The use of engaging, immersive activities\u2014such as project-based learning, field trips, and role-play\u2014further excites children about their learning. This approach fosters curiosity, allowing students to explore topics in depth, think critically, and develop a genuine interest in the humanities. Through a structured yet stimulating curriculum, we ensure that every child not only retains knowledge but also sees the relevance and excitement in exploring the world around them.</p><br>\n\n<p>Our PSHE curriculum, along with assemblies and responsive planning, places children's well-being and personal development at the heart of our education. Through a carefully designed PSHE program, we focus on building emotional intelligence, resilience, and self-awareness, ensuring children develop a strong sense of identity and confidence. Our assemblies celebrate values such as kindness, empathy, and positive role models, reinforcing these messages. Philosophy for Children further enhances this by fostering abstract thinking, encouraging curiosity, and promoting empathy. By engaging with complex ideas and exploring different perspectives, children develop critical thinking skills and a deeper understanding of others. Responsive planning ensures that we adapt to the evolving needs of our students, offering support and challenges as needed. This holistic approach empowers children to take ownership of their learning, fostering confident, compassionate learners who believe in their ability to make a positive impact on the world.</p><p><a href=\"https://www.brookfield.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -1770,8 +1769,8 @@
             ],
             "qualifiedTeachersPercent": null,
             "pupilAdultRatio": null,
-            "financialReserves": "\u00a31,733,900",
-            "changeYearReserves": "\u00a3745,200"
+            "financialReserves": "\u00a32,260,700",
+            "changeYearReserves": "\u00a3526,800"
         },
         "curriculum": {
             "curriculumAim": "<p>We plan closely with our NHS colleagues to ensure that learning is an integral part of pupils\u2019 admissions and that stress around falling behind at school is minimised. We want pupils to have fun when learning at our school and recognise that engaging in learning and being motivated to achieve educational goals can promote overall well being and be a key part of recovery.</p>\n<br>\n<p>We work both within and beyond the framework of the National Curriculum, helping pupils to continue to make progress in core subjects, whilst also encouraging understanding and appreciation of the arts, humanities and technology and developing their spiritual, moral, cultural and social education. We also mark national events and celebrations that are familiar features of pupils\u2019 home school calendars.</p><p><a href=\"https://www.goshschool.org/assets/Documents/Attachments/SECONDARY-CURRICULUM-OVERVIEW-2024-to-2025.pdf\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -2023,15 +2022,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 191,
+            "pupilsNum": 194,
             "ethnicGroupsNum": 5,
             "languagesNum": 9,
-            "SENDPercent": 8.9,
-            "BMEPercent": 69.1,
+            "SENDPercent": 9.8,
+            "BMEPercent": 70.1,
             "disadvantagedPupilsPercent": 5.3,
-            "englishAdditionalLangPercent": 55.5,
-            "absencePercent": 3.4,
-            "persistentAbsenteesPercent": 5.4,
+            "englishAdditionalLangPercent": 55.7,
+            "absencePercent": 2.9,
+            "persistentAbsenteesPercent": 4.7,
             "specificLanguages": [
                 "Bengali",
                 "Danish",
@@ -2055,8 +2054,8 @@
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 12.8,
-            "financialReserves": "\u00a3200,100",
-            "changeYearReserves": "-\u00a34,300"
+            "financialReserves": "\u00a3259,200",
+            "changeYearReserves": "\u00a359,100"
         },
         "curriculum": {
             "curriculumAim": "<p>The design, content, implementation, and evaluation of our curriculum plays a <b>key role</b> in how we make our school vision come to life and enable all in our school to <b>experience life in all its fullness</b>.</p>\n\n<p>The ambitious breadth of our curriculum provision and the links we make <b>across the curriculum</b>, to transferable skills and to personal development, including the development of <b>emotional well-being</b>, spirituality, and a <b>sense of community and responsibility</b>, are very important parts of our curriculum design.</p>\n\n<p>Our curriculum reflects and supports our pursuit of <b>academic excellence for all</b> and our vision for <b>creativity</b> in all we do.</p><p><a href=\"https://christchurchschool.co.uk/key-information/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -2310,15 +2309,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 173,
+            "pupilsNum": 171,
             "ethnicGroupsNum": 4,
             "languagesNum": 3,
-            "SENDPercent": 21.4,
-            "BMEPercent": 72.3,
+            "SENDPercent": 25.7,
+            "BMEPercent": 74.9,
             "disadvantagedPupilsPercent": 51.3,
-            "englishAdditionalLangPercent": 55.5,
-            "absencePercent": 6.3,
-            "persistentAbsenteesPercent": 18.2,
+            "englishAdditionalLangPercent": 59.6,
+            "absencePercent": 5.5,
+            "persistentAbsenteesPercent": 17.6,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -2338,8 +2337,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.0,
-            "financialReserves": "\u00a3211,300",
-            "changeYearReserves": "\u00a3127,000"
+            "financialReserves": "\u00a3302,100",
+            "changeYearReserves": "\u00a390,800"
         },
         "curriculum": {
             "curriculumAim": "<p>We are proud of our rich, inclusive curriculum at Christ Church. Camden, London and the world are our classrooms and we aim to make good use of them! We are seeking to embrace all that God has created, to learn together and, as our vision statement says, care, learn and work together for God.</p>\n<br>\n<p>We want all our children to understand that through knowledge and learning they will expand their horizons. We aim to create a thirst in all our children to spread their wings and seek further knowledge in everything that they are interested in and are passionate about and to use this understanding for good.</p>\n<br>\n<p>We want them to learn all about themselves, their cultures, their community (past and present), their places of origin and to develop a sense of pride and understanding who they are as Camden, London and world citizens. We want the children to be proud of their British heritage and the associated values. This is also known as \u2018cultural capital\u2019.</p>\n<br>\n<p>We use our six Christian values, Creation, Community, Wisdom, Endurance, Thankfulness, Reconciliation to reinforce and enrich our teaching wherever applicable.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/page/?title=Curriculum&pid=8\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -2598,15 +2597,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 224,
+            "pupilsNum": 228,
             "ethnicGroupsNum": 5,
             "languagesNum": 8,
-            "SENDPercent": 30.8,
-            "BMEPercent": 82.6,
+            "SENDPercent": 25.0,
+            "BMEPercent": 82.0,
             "disadvantagedPupilsPercent": 41.4,
-            "englishAdditionalLangPercent": 58.5,
-            "absencePercent": 5.8,
-            "persistentAbsenteesPercent": 13.0,
+            "englishAdditionalLangPercent": 61.0,
+            "absencePercent": 6.5,
+            "persistentAbsenteesPercent": 18.7,
             "specificLanguages": [
                 "English",
                 "Spanish",
@@ -2632,8 +2631,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.2,
-            "financialReserves": "\u00a3315,300",
-            "changeYearReserves": "\u00a346,900"
+            "financialReserves": "\u00a3235,000",
+            "changeYearReserves": "-\u00a380,400"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum helps <b>all children</b> to succeed in their <b>academic</b> and <b>personal</b> development. The content is inclusive, reflecting our diverse <b>community</b> and commitment to <b>anti-racist practices</b>.</p>\n\n<p>The curriculum is filled with <b>first-hand, purposeful experiences</b> which allow children to expand their horizons and benefit from the breadth of <b>cultural opportunities</b> available in our locality. Children are encouraged to <b>take on challenges</b> and delve deeper to extend their expertise.</p>\n\n<p>We provide enriching arts and cultural experiences as part of our entitlement pledge that are fundamental to their cultural and holistic development.</p><p><a href=\"https://www.chrishatton.camden.sch.uk/Curriculum/Our-Curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -2890,15 +2889,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 204,
+            "pupilsNum": 211,
             "ethnicGroupsNum": 6,
             "languagesNum": 6,
-            "SENDPercent": 40.2,
-            "BMEPercent": 95.6,
+            "SENDPercent": 37.9,
+            "BMEPercent": 95.3,
             "disadvantagedPupilsPercent": 54.2,
-            "englishAdditionalLangPercent": 80.9,
-            "absencePercent": 6.6,
-            "persistentAbsenteesPercent": 20.7,
+            "englishAdditionalLangPercent": 80.1,
+            "absencePercent": 6.0,
+            "persistentAbsenteesPercent": 17.1,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -2917,12 +2916,13 @@
             ],
             "specificSEND": [
                 "Social, emotional and mental health",
-                "Speech, language and communication needs"
+                "Speech, language and communication needs",
+                "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 8.8,
-            "financialReserves": "\u00a3305,100",
-            "changeYearReserves": "-\u00a328,000"
+            "financialReserves": "\u00a3257,500",
+            "changeYearReserves": "-\u00a347,600"
         },
         "curriculum": {
             "curriculumAim": "<p>Our spiralling curriculum is based around six themes, which children learn about each year. These are: Wellbeing, Diversity and Inclusion, Local Citizens, Global Citizens, Looking after the Planet, and Aspirations. All these themes run through all of our learning across the year, but a half-termly focus gives us a chance to explore each theme in depth through linked core texts.</p>\n<br>\n<p>We see our curriculum as a tool to respond to the needs of children and the community. We have looked at what we need to teach our children so they can become productive citizens. Whole-school projects help bring the school community together and are led by the School Council.</p><p><a href=\"https://www.edithneville.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -3174,15 +3174,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 237,
+            "pupilsNum": 233,
             "ethnicGroupsNum": 6,
             "languagesNum": 8,
-            "SENDPercent": 27.4,
-            "BMEPercent": 61.6,
+            "SENDPercent": 27.0,
+            "BMEPercent": 60.1,
             "disadvantagedPupilsPercent": 18.6,
-            "englishAdditionalLangPercent": 42.6,
-            "absencePercent": 3.7,
-            "persistentAbsenteesPercent": 5.4,
+            "englishAdditionalLangPercent": 44.2,
+            "absencePercent": 4.0,
+            "persistentAbsenteesPercent": 7.0,
             "specificLanguages": [
                 "Albanian/Shqip",
                 "Bengali",
@@ -3209,8 +3209,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.1,
-            "financialReserves": "\u00a344,300",
-            "changeYearReserves": "-\u00a394,600"
+            "financialReserves": "\u00a352,900",
+            "changeYearReserves": "\u00a38,600"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is designed so that all children can succeed and progress in their academic and personal development, becoming interested and interesting people who love learning. Our guiding principle is one of 'low threshold, high ceiling' which means that all children can access the learning, but it is challenging and highly ambitious.</p>\n\n<p>We have sequenced learning in each subject so that every child builds knowledge, from Nursery through to Year 6. Classes study one subject-based topic in depth each term (history, science or geography-led) so that children develop a diverse body of knowledge. Enrichment through arts, trips and visitors makes learning vivid, engaging and memorable. Children can benefit from the wealth of cultural opportunities in London, with teachers skilfully planning trips and experiences, and their learning in the arts and PE is enhanced by subject specialist teachers.</p><p><a href=\"https://www.eleanorpalmer.camden.sch.uk/Curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -3477,15 +3477,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 231,
+            "pupilsNum": 233,
             "ethnicGroupsNum": 7,
             "languagesNum": 8,
-            "SENDPercent": 10.8,
-            "BMEPercent": 72.7,
+            "SENDPercent": 15.9,
+            "BMEPercent": 71.2,
             "disadvantagedPupilsPercent": 9.8,
-            "englishAdditionalLangPercent": 35.5,
-            "absencePercent": 4.3,
-            "persistentAbsenteesPercent": 9.9,
+            "englishAdditionalLangPercent": 32.6,
+            "absencePercent": 3.6,
+            "persistentAbsenteesPercent": 5.6,
             "specificLanguages": [
                 "English",
                 "French",
@@ -3511,8 +3511,8 @@
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 12.5,
-            "financialReserves": "\u00a399,800",
-            "changeYearReserves": "-\u00a310,300"
+            "financialReserves": "\u00a390,400",
+            "changeYearReserves": "-\u00a39,300"
         },
         "curriculum": {
             "curriculumAim": "<p>Our ambitious curriculum reflects and supports our pursuit of academic excellence for all. The\u00a0breadth of our\u00a0provision celebrates our diverse community, and we utilise our close proximity to London landmarks to enrich children's learning and cultural opportunities. The development of emotional well-being, and building resilience, spirituality and a sense of community and responsibility, are vital parts of our curriculum design.</p><p><a href=\"https://www.emmanuel.camden.sch.uk/page/?title=Curriculum&pid=7\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -3752,15 +3752,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 230,
+            "pupilsNum": 228,
             "ethnicGroupsNum": 4,
             "languagesNum": 8,
-            "SENDPercent": 10.9,
-            "BMEPercent": 75.2,
+            "SENDPercent": 11.8,
+            "BMEPercent": 75.4,
             "disadvantagedPupilsPercent": 12.5,
-            "englishAdditionalLangPercent": 59.1,
-            "absencePercent": 6.0,
-            "persistentAbsenteesPercent": 17.5,
+            "englishAdditionalLangPercent": 56.1,
+            "absencePercent": 6.6,
+            "persistentAbsenteesPercent": 18.7,
             "specificLanguages": [
                 "English",
                 "Hebrew",
@@ -3784,8 +3784,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 10.2,
-            "financialReserves": "-\u00a331,900",
-            "changeYearReserves": "-\u00a369,000"
+            "financialReserves": "-\u00a3207,200",
+            "changeYearReserves": "-\u00a3175,200"
         },
         "curriculum": {
             "curriculumAim": "<p>At the heart of our broad and balanced curriculum is the National Curriculum with a strong focus on reading, writing and maths. We use The National Curriculum as a springboard to provide ambitious learning opportunities whilst nurturing strong social, emotional and spiritual well-being all wrapped up in a rich cultural blanket of exciting enrichment experiences where we promote achievement in every area whilst nurturing social, emotional and spiritual well-being.<p>\n\n<p>Through our broadly topic-based curriculum and teaching, we want our children to be and learn about significant individuals with the essential knowledge and communication skills to succeed in life and to understand their place in our school, our town, our city, our country, and our world. Where appropriate connections and themes are used in different subjects to deepen skills and knowledge.</p>\n<p><a href=\"http://www.fitzjohns.camden.sch.uk/school_information/curriculum/curriculum.html\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -4045,15 +4045,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 215,
+            "pupilsNum": 216,
             "ethnicGroupsNum": 7,
             "languagesNum": 5,
-            "SENDPercent": 24.7,
-            "BMEPercent": 83.3,
+            "SENDPercent": 24.1,
+            "BMEPercent": 81.9,
             "disadvantagedPupilsPercent": 46.5,
-            "englishAdditionalLangPercent": 45.6,
-            "absencePercent": 5.1,
-            "persistentAbsenteesPercent": 13.9,
+            "englishAdditionalLangPercent": 38.0,
+            "absencePercent": 7.3,
+            "persistentAbsenteesPercent": 28.2,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -4078,8 +4078,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.8,
-            "financialReserves": "\u00a3143,400",
-            "changeYearReserves": "\u00a311,100"
+            "financialReserves": "\u00a3149,200",
+            "changeYearReserves": "\u00a35,900"
         },
         "curriculum": {
             "curriculumAim": "<p>The key tenets of our curriculum are: \n    <ol>\n        <li>creating experiences which bring learning to life;</li>\n        <li>immersing the children in rich literature;</li>\n        <li>enabling children to share and celebrate their learning.</li>\n    </ol>\n</p>\n\n<p>Fleet embraces a topic-based learning approach, where teachers design immersive themes each term tailored to their class\u2019s needs and interests and attempt to bring in all subjects under that thematic umbrella. Key texts related to each topic provide a foundation for cross-curricular lessons, fostering an engaging, cohesive learning experience.</p>\n\n<p>We aim to ensure our curriculum reflects the multicultural nature of our community. Teachers collaborate to select and plan high-quality resources, ensuring purposeful learning that captures student enthusiasm. Class trips and visitors enrich each topic, offering real-world connections to classroom learning. Every term, classes undertake 4-5 trips or workshops linked to the topic subject to bring the learning outside the classroom.</p>\n\n<p>Students showcase their learning through term-end assemblies, weekly Sharing Assemblies, and newsletters.</p><p><a href=\"https://www.fleet.camden.sch.uk/learning/curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -4288,15 +4288,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 35,
+            "pupilsNum": 40,
             "ethnicGroupsNum": 10,
             "languagesNum": 2,
             "SENDPercent": 100.0,
-            "BMEPercent": 77.1,
+            "BMEPercent": 82.5,
             "disadvantagedPupilsPercent": 53.1,
             "englishAdditionalLangPercent": 100.0,
-            "absencePercent": 8.6,
-            "persistentAbsenteesPercent": 35.7,
+            "absencePercent": 7.7,
+            "persistentAbsenteesPercent": 31.3,
             "specificLanguages": [
                 "British Sign Language (BSL)",
                 "English"
@@ -4318,8 +4318,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 1.8,
-            "financialReserves": "\u00a3656,500",
-            "changeYearReserves": "\u00a3242,600"
+            "financialReserves": "\u00a3725,700",
+            "changeYearReserves": "\u00a369,200"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is designed to enable all our pupils to learn in a fun, meaningful, and engaging way, ensuring they make progress and achieve their full potential.</p>\n\n<p>The curriculum is delivered in BSL as the children's first and preferred language, with English taught in parallel so that pupils become bilingual in both languages.</p>\n\n<p>The curriculum, based on the National Curriculum and the EYFS Development Guidance, is broad and balanced, cross-curricular, and relevant to pupils' needs and experiences. It provides coverage, content, progression, and structure that is fit for purpose.</p>\n\n<p>Different themes and topics are taught each half term, allowing pupils to make meaningful links between subjects and apply and consolidate their learning.</p>\n\n<p>Individual, personalised learning programmes are designed for specific pupils with more complex needs, using a life-skills-based curriculum to develop language, communication, thinking, self-awareness, knowledge of the world, play, social, and creative skills.</p><p><a href=\"https://www.fbarnes.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -4583,15 +4583,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 424,
+            "pupilsNum": 421,
             "ethnicGroupsNum": 9,
             "languagesNum": 13,
-            "SENDPercent": 25.7,
+            "SENDPercent": 25.2,
             "BMEPercent": 62.5,
             "disadvantagedPupilsPercent": 36.1,
-            "englishAdditionalLangPercent": 41.0,
-            "absencePercent": 7.2,
-            "persistentAbsenteesPercent": 21.2,
+            "englishAdditionalLangPercent": 43.0,
+            "absencePercent": 5.8,
+            "persistentAbsenteesPercent": 17.9,
             "specificLanguages": [
                 "Albanian/Shqip",
                 "Arabic",
@@ -4626,8 +4626,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.6,
-            "financialReserves": "\u00a3277,600",
-            "changeYearReserves": "\u00a3120,000"
+            "financialReserves": "\u00a3299,400",
+            "changeYearReserves": "\u00a321,700"
         },
         "curriculum": {
             "curriculumAim": "<p>At Gospel Oak, our curriculum embraces a topic-based approach to teaching several subjects, building connections between different areas of learning and deepening understanding. While science, history, geography, art and design & technology follow this method, subjects like English, maths, computing, languages, music, PSHE, PE, and RE are taught separately, with relevant links made wherever possible.</p>\n<br>\n\n<p>Our curriculum also cultivates an awareness of life in modern Britain. Democracy thrives within our school, with avenues for pupil voice through the Junior Leadership Team and surveys. We reinforce the importance of laws through routines, assemblies and behaviour support, teaching children about their value, responsibilities, and consequences.</p>\n<br>\n\n<p>In our safe and supportive environment, children are encouraged to make choices, exercise their rights, and develop cooking skills with a focus on healthy eating. Mutual respect is central to our ethos, evident in our mission statement and relationships across the school. Tolerance and understanding are promoted through exploring cultural diversity in various subjects and inviting contributions from different faiths or religions to enrich learning experiences.</p>\n<br>\n\n<p>The school's computing curriculum is a significant strength because it is comprehensive, inclusive, and forward-thinking. It equips children with essential digital literacy, coding, and problem-solving skills, ensuring they are confident, competent users of technology. The focus on safe and responsible use of technology helps develop a strong digital citizenship ethos. Integrating computing across subjects enhances engagement and supports wider learning goals. The school's approach, including regular assessments and home access to online learning platforms, ensures consistent progress monitoring and strong home-school connections, preparing pupils well for future academic and real-world challenges.</p>\n<br>\n\n<p>The music curriculum at Gospel Oak is a key strength due to its comprehensive, inclusive, and progressive approach. It provides children with opportunities to engage in high-quality music education, learn instruments, and participate in live music experiences. With specialist teaching and tailored support, all pupils, including those with SEND, can access and excel in music. The curriculum fosters creativity, self-expression, and ensemble skills, developing both individual and group musicianship. Regular performances and strong links with Camden Music enhance community involvement. The use of technology and varied assessment methods ensures ongoing progress and a rich, dynamic learning experience for all children.</p>\n<br>\n\n<p>The PE curriculum at Gospel Oak is a key strength due to its comprehensive and inclusive approach, which promotes both physical and mental well-being. It offers a wide range of activities that cater to diverse interests, from gymnastics and dance to competitive sports. The curriculum encourages children to develop essential skills, including teamwork, resilience, and sportsmanship while fostering a lifelong positive attitude toward physical activity. Specialist teaching and partnerships with local sports organisations enhance the quality of provision, and consistent assessment practices ensure that every child makes progress. The programme also strengthens community ties through events like sports fixtures and fun runs.</p><p><a href=\"https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://sites.google.com/gospeloakschool.com/gospel-oak-primary-and-nursery/curriculum&ved=2ahUKEwjjxePjtJOKAxUdSUEAHYgoGtAQFnoECBwQAQ&usg=AOvVaw13YWwQR0krBZbSliFJEeQw\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -4906,15 +4906,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 199,
+            "pupilsNum": 208,
             "ethnicGroupsNum": 3,
             "languagesNum": 10,
-            "SENDPercent": 11.1,
-            "BMEPercent": 63.8,
+            "SENDPercent": 11.5,
+            "BMEPercent": 65.4,
             "disadvantagedPupilsPercent": 8.9,
-            "englishAdditionalLangPercent": 54.3,
-            "absencePercent": 4.1,
-            "persistentAbsenteesPercent": 7.4,
+            "englishAdditionalLangPercent": 53.8,
+            "absencePercent": 5.3,
+            "persistentAbsenteesPercent": 15.5,
             "specificLanguages": [
                 "English",
                 "Chinese",
@@ -4933,15 +4933,13 @@
                 "White & Asian"
             ],
             "specificSEND": [
-                "Specific learning difficulty",
                 "Social, emotional and mental health",
-                "Speech, language and communication needs",
-                "Autistic spectrum disorder"
+                "Speech, language and communication needs"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 11.3,
-            "financialReserves": "-\u00a389,000",
-            "changeYearReserves": "-\u00a3169,900"
+            "financialReserves": "-\u00a3196,200",
+            "changeYearReserves": "-\u00a3107,200"
         },
         "curriculum": {
             "curriculumAim": "<p>We have designed a rich and ambitious curriculum that has pupils\u2019 well-being and different needs at its heart. Staff have clarity about what is taught from early years onwards. By linking our literacy and reading texts to chronologically organised History themes, we ensure that learning is embedded and children are engaged in their learning.</p>\n<br>\n<p>Teaching is carefully broken down into well-organised steps. This helps pupils to build their knowledge and skills progressively.</p><p><a href=\"https://hampsteadprimary.co.uk/curriculum/curriculum-overview/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -5214,15 +5212,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 1228,
+            "pupilsNum": 1191,
             "ethnicGroupsNum": 19,
             "languagesNum": 20,
-            "SENDPercent": 15.6,
-            "BMEPercent": 81.5,
+            "SENDPercent": 15.4,
+            "BMEPercent": 81.4,
             "disadvantagedPupilsPercent": 50.2,
-            "englishAdditionalLangPercent": 35.4,
-            "absencePercent": 7.6,
-            "persistentAbsenteesPercent": 19.5,
+            "englishAdditionalLangPercent": 33.5,
+            "absencePercent": 9.8,
+            "persistentAbsenteesPercent": 28.2,
             "specificLanguages": [
                 "English",
                 "Arabic",
@@ -5268,16 +5266,16 @@
             ],
             "specificSEND": [
                 "Specific learning difficulty",
+                "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
-                "Hearing impairment",
                 "Physical disability",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 97,
             "pupilAdultRatio": 11.0,
-            "financialReserves": "\u00a31,376,000",
-            "changeYearReserves": "\u00a3505,700"
+            "financialReserves": "\u00a31,127,000",
+            "changeYearReserves": "-\u00a3249,000"
         },
         "curriculum": {
             "curriculumAim": "<p>The Hampstead School curriculum \u2013 the total educational experience of our students \u2013 embodies our values. It fosters sophisticated critical thought and an understanding of the crucial importance of effort, within a safe, ambitious and inclusive environment. It enables learners to Think Big, Work Hard and Be Kind.</p>\n<br>\n<p>Like the community we serve, our curriculum is diverse and creative. It grows passionate, life-long learners, equipped with the skills, knowledge and confidence necessary to thrive in modern society. It provides our young people with the extracurricular opportunities, personalised guidance and necessary currency to make informed, aspirational choices about their futures.</p>\n<br>\n<p>Our curriculum celebrates our differences and what we have in common. An ever-developing understanding of equity, diversity and inclusion is complemented by universally high expectations; all of our students have an entitlement to an outstanding education, personalised to their needs.</p>\n<br>\n<p>Our curriculum is never finished. It grows and changes as we grow and change.</p><p><a href=\"https://www.hampsteadschool.org.uk/curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -5332,12 +5330,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024275_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024275_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 43.1 means Hampstead pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 38.4 means Hampstead pupils averaged just below a grade 4 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024275_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024275_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -5357,7 +5355,7 @@
         },
         "SEND": {
             "sendSupportInfo": "At Hampstead School, we are committed to fostering an inclusive learning environment where every child, including those with additional needs, has access to the support they need to thrive. Our priority is to ensure that all students make progress, achieve their full potential, and feel safe, supported, and valued.\n\nWe place great emphasis on building strong, collaborative relationships with parents/carers, students, and staff. This partnership ensures that we can provide the tailored support each child requires to succeed.\n\nOur dedicated Achievement Support Faculty is well-equipped to support students, including the Assistant Head for Inclusion and SEND, the Deputy SENDCo, SEND teachers, Higher-Level Teaching Assistants, and Teaching Assistants. In addition, we have an on-site school counsellor and collaborate closely with a visiting Mental Health Support Team, Educational Psychologist, and Speech and Language Therapist. Together, we ensure that all students receive the comprehensive support they need to succeed in a nurturing and inclusive environment.<p><a href=\"https://www.hampsteadschool.org.uk/_site/data/files/policies/60E28A6EB27F402AB3EE29326C692989.pdf\" target=\"_blank\" class=\"about__link\">Link to SEND policy</a></p>",
-            "inclusivePracticeInfo": "How Hampstead School ensures inclusion is at the very centre of our work with students:\n\u2022 A whole-School Approach: We adopt a school-wide strategy to support students with SEND, engaging all staff in fostering an inclusive learning environment. \n\u2022 An inclusive approach to teaching: We invest in ongoing professional development, empowering teachers with the skills to adapt lessons and ensure every student can succeed and make progress.\n\u2022 Partnership with Parents: We actively involve parents and carers.\n\u2022 Expert Support: We provide targeted resources and specialist support for students with SEND, involving specialist services where necessary.\n\u2022 Mental Health and Wellbeing: We place a strong emphasis on the mental health and wellbeing of all students, creating a safe and nurturing environment for learning.\n\u2022 Restorative Practices: Our staff are trained in restorative practices to respond effectively to the emotional needs of students,\n<p><a href=\"https://www.hampsteadschool.org.uk/_site/data/files/policies/032A07E06C2A824D4D0CCDE99FCBB89A.pdf\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
+            "inclusivePracticeInfo": "How Hampstead School ensures inclusion is at the very centre of our work with students:\n\u2022\tA whole-School Approach: We adopt a school-wide strategy to support students with SEND, engaging all staff in fostering an inclusive learning environment. \n\u2022\tAn inclusive approach to teaching: We invest in ongoing professional development, empowering teachers with the skills to adapt lessons and ensure every student can succeed and make progress.\n\u2022\tPartnership with Parents: We actively involve parents and carers.\n\u2022\tExpert Support: We provide targeted resources and specialist support for students with SEND, involving specialist services where necessary.\n\u2022\tMental Health and Wellbeing: We place a strong emphasis on the mental health and wellbeing of all students, creating a safe and nurturing environment for learning.\n\u2022\tRestorative Practices: Our staff are trained in restorative practices to respond effectively to the emotional needs of students,\n<p><a href=\"https://www.hampsteadschool.org.uk/_site/data/files/policies/032A07E06C2A824D4D0CCDE99FCBB89A.pdf\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
         }
     },
     {
@@ -5515,15 +5513,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 39,
+            "pupilsNum": 36,
             "ethnicGroupsNum": 11,
             "languagesNum": null,
             "SENDPercent": 100.0,
-            "BMEPercent": 53.8,
+            "BMEPercent": 55.6,
             "disadvantagedPupilsPercent": 80.6,
-            "englishAdditionalLangPercent": 12.8,
-            "absencePercent": 34.5,
-            "persistentAbsenteesPercent": 69.2,
+            "englishAdditionalLangPercent": 16.7,
+            "absencePercent": 33.5,
+            "persistentAbsenteesPercent": 76.3,
             "specificLanguages": [
                 ""
             ],
@@ -5545,8 +5543,8 @@
             ],
             "qualifiedTeachersPercent": 91,
             "pupilAdultRatio": 1.3,
-            "financialReserves": "\u00a35,900",
-            "changeYearReserves": "-\u00a3394,700"
+            "financialReserves": "-\u00a3622,800",
+            "changeYearReserves": "-628700"
         },
         "curriculum": {
             "curriculumAim": "<p>At Harmood, we aim to help students become confident young adults by developing both their social and personal skills alongside their academic knowledge. Our goal is for each student to become a successful, active, well-balanced adult who can contribute to their community and secure employment.</p>\n<br>\n<p>Students have access to all national curriculum subjects, with a strong emphasis on Maths, English, Food, and Personal Development. We also provide opportunities for cooking and participating in community activities, including partnerships with Arsenal and Growing Green.</p>\n<br>\n<p>Given the SEMH needs of our students, our curriculum is designed to prioritise emotional and mental wellbeing, where we collaborate with speech and language therapists and educational psychologists to provide targeted support.</p><p><a href=\"https://www.harmood.h3federation.org.uk/279/our-curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -5820,15 +5818,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 909,
+            "pupilsNum": 878,
             "ethnicGroupsNum": 10,
             "languagesNum": 6,
-            "SENDPercent": 19.8,
-            "BMEPercent": 82.2,
+            "SENDPercent": 22.6,
+            "BMEPercent": 81.3,
             "disadvantagedPupilsPercent": 0.7,
-            "englishAdditionalLangPercent": 50.6,
-            "absencePercent": 12.3,
-            "persistentAbsenteesPercent": 40.7,
+            "englishAdditionalLangPercent": 48.7,
+            "absencePercent": 15.3,
+            "persistentAbsenteesPercent": 48.6,
             "specificLanguages": [
                 "Arabic",
                 "Persian",
@@ -5858,8 +5856,8 @@
             ],
             "qualifiedTeachersPercent": 95,
             "pupilAdultRatio": 9.6,
-            "financialReserves": "-\u00a3260,300",
-            "changeYearReserves": "-\u00a3397,900"
+            "financialReserves": "-\u00a3468,600",
+            "changeYearReserves": "-\u00a3208,300"
         },
         "curriculum": {
             "curriculumAim": "<p>The Haverstock curriculum is at the heart of everything we do. It is designed to provide a first-class education for every young person and equip them with the knowledge and skills they need to strive for excellence in their studies and beyond.</p>\n\n<p>Our knowledge-led curriculum is ambitious and carefully sequenced to harness students\u2019 curiosity, and to support and stretch them to make excellent progress in each subject. Our broad and balanced curriculum ensures that students study each subject at the depth required to realise their passions and interests, and provides them with the opportunities to pursue these.</p>\n\n<p>We utilise our Camden location to bring our curriculum to life; this is achieved through projects such as the \u2018Take the Stage\u2019 collaboration with the Donmar Warehouse theatre, and student-led curated art shows at galleries such as Cubitt studios and the Freelands Foundation.</p>\n\n<p>Woven into our knowledge rich curriculum is our outstanding careers provision that supports students in making informed choices about their future. We offer the best careers programme in Camden - rivalling the very best schools nationwide, and have over 100 businesses from a wide range of industries and sectors supporting our students from Year 7 - 13.</p>\n\n<p>By combining academic rigour, cultural enrichment, and exceptional career support, the Haverstock curriculum inspires our students to aim high and prepares them for success in their studies and future pathways.</p><p><a href=\"https://www.haverstock.camden.sch.uk/419/curriculum-structures\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -5908,12 +5906,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024104_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024104_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 41.3 means Haverstock pupils averaged just above a grade 4 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 39.6 means Haverstock pupils averaged just below a grade 4 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024104_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024104_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -6085,15 +6083,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 228,
+            "pupilsNum": 220,
             "ethnicGroupsNum": 6,
             "languagesNum": 10,
-            "SENDPercent": 24.6,
-            "BMEPercent": 78.5,
+            "SENDPercent": 26.4,
+            "BMEPercent": 77.7,
             "disadvantagedPupilsPercent": 41.9,
-            "englishAdditionalLangPercent": 64.0,
-            "absencePercent": 7.1,
-            "persistentAbsenteesPercent": 23.2,
+            "englishAdditionalLangPercent": 60.9,
+            "absencePercent": 5.8,
+            "persistentAbsenteesPercent": 15.7,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -6121,8 +6119,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 12.3,
-            "financialReserves": "\u00a3121,400",
-            "changeYearReserves": "\u00a362,100"
+            "financialReserves": "\u00a3217,100",
+            "changeYearReserves": "\u00a395,700"
         },
         "curriculum": {
             "curriculumAim": "At Hawley, we have a rich and varied curriculum that follows a topic-led approach. These are driven by history and geography, linked closely to other areas including English, art and DT. The curriculum is carefully designed to revisit previous learning, enabling children to build on previous success and create meaningful links with a depth of understanding. Other subject areas are taught discretely, including maths, science and computing, with some areas taught by specialist teachers across the school (PE, music and French). We understand that children in our community learn best through first hand experience, and offer a wide range of purposeful experiences to enrich their learning. We aim to build resilience, challenging children throughout all areas, with a particular focus on personal development and leadership. <p><a href=\"https://www.hawley.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -6376,13 +6374,13 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 31,
+            "pupilsNum": 33,
             "ethnicGroupsNum": 8,
             "languagesNum": null,
-            "SENDPercent": 100.0,
-            "BMEPercent": 67.7,
+            "SENDPercent": 87.9,
+            "BMEPercent": 63.6,
             "disadvantagedPupilsPercent": 63.2,
-            "englishAdditionalLangPercent": 29.0,
+            "englishAdditionalLangPercent": 24.2,
             "absencePercent": null,
             "persistentAbsenteesPercent": null,
             "specificLanguages": [
@@ -6403,8 +6401,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 4.8,
-            "financialReserves": "\u00a3200,500",
-            "changeYearReserves": "-\u00a324,300"
+            "financialReserves": "\u00a354,500",
+            "changeYearReserves": "-\u00a3146,000"
         },
         "curriculum": {
             "curriculumAim": "<p>The school's curriculum is designed to equip all pupils with what they require to successfully transition to mainstream education or to post-16.</p>\n\n<p>The school focuses on ensuring students have the skills, knowledge and qualifications in maths and English that enable them to be successful in the world.</p>\n\n<p>Access to a wide range of vocational subjects, experiences and qualifications is another area in which the offer differs to that of mainstream education.</p>\n\n<p>We recognise that our students need a curriculum that makes them want to come to school and one where they can feel a sense of success throughout each day to reframe their perspective of education.</p><p><a href=\"https://heath.h3federation.org.uk/237/curriculum-overview?search=curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -6663,15 +6661,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 204,
+            "pupilsNum": 200,
             "ethnicGroupsNum": null,
             "languagesNum": null,
-            "SENDPercent": 25.5,
-            "BMEPercent": 60.3,
+            "SENDPercent": 26.5,
+            "BMEPercent": 67.0,
             "disadvantagedPupilsPercent": 33.7,
-            "englishAdditionalLangPercent": 28.9,
-            "absencePercent": 4.4,
-            "persistentAbsenteesPercent": 13.0,
+            "englishAdditionalLangPercent": 27.5,
+            "absencePercent": 3.4,
+            "persistentAbsenteesPercent": 8.5,
             "specificLanguages": [
                 "Bengali",
                 "Arabic"
@@ -6682,12 +6680,13 @@
             "specificSEND": [
                 "Specific learning difficulty",
                 "Social, emotional and mental health",
-                "Speech, language and communication needs"
+                "Speech, language and communication needs",
+                "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 10.9,
-            "financialReserves": "\u00a3136,900",
-            "changeYearReserves": "\u00a339,200"
+            "financialReserves": "\u00a3156,200",
+            "changeYearReserves": "\u00a319,300"
         },
         "curriculum": {
             "curriculumAim": "<p>It is our intention to provide a broad, inspiring and inclusive curriculum that ensures all children have a wide range of opportunities to explore, question and deepen their thinking over time. Subjects are taught as distinct disciplines that are knowledge-rich and sequenced meaningfully so that, as children move up through the school, they consolidate and develop their subject-specific knowledge over time.</p>\n<br>\n\n<p>Learning is brought to life by making it memorable and engaging, both in the classroom and beyond. We believe that working with drama, art, music and sporting specialists through whole-school projects, performances and competitions enhances our curriculum. These creative, cultural and sporting activities symbolise the holistic and inclusive view of education that runs through our school, with the development of the whole child driving all that we do.</p>\n<br>\n\n<p>Our curriculum supports our children in becoming: caring citizens who show care to each other, the local community and wider world and who know how their actions can help others; courageous communicators who ask questions, speak knowledgeably, extend their vocabulary, take risks, learn from their mistakes and challenge themselves through new experiences; co-operative learners who work well together, negotiate and compromise, share ideas, listen to and support one another.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/parents/day-to-day/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -6703,9 +6702,9 @@
             "strengths": "temp"
         },
         "support": {
-            "childSafetyAndHappiness": "<p>We live through our Christian verse, 'Strong in our faith in God, let us consider how we may spur one another on towards love and good deeds, by encouraging one another.' (Hebrews 10:23-25) and our school values of care, courage and co-operation. They are equally fundamental in ensuring that children feel safe, secure and happy in all aspects of school life.</p>\n<br>\n<p>We know that in order to thrive, our children need secure and trusting relationships with all those around them. It is a priority for us to start to build this with children and parents, from the day they enter our school. The children are always involved in the design or development of play spaces in the school to ensure that the needs of every child are met in their time of play and social growth with their peers as well as with all children in our school.</p>\n<br>\n\n<p>Safeguarding at HTSS is robust and everyone knows that it is their responsibility to protect our children. Staff are consistent in reporting any concerns.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/HTSS-Relationships-Behaviour-policy-2024-25.pdf\" target=\"_blank\" class=\"about__link\">Link to safeguarding policy</a></p>",
-            "bullyingProtection": "<p>We support children in building happy and safe relationships with all children in the school. Any behaviour that is repeated, targeted and potentially bullying is promptly responded to, ensuring all pupils are heard.</p>\n<br>\n\n<p>We treat children fairly and sensitively; we listen to them, we hear both sides of any disagreements, and we help children sort problems out in a way that enables resolution. We strongly promote children having a fresh start that expects learning from our mistakes.</p>\n<br>\n\n<p>We actively involve parents in any behaviour concerns and expect that school expectations are reinforced at home.</p><p><a href=https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Relationships-Behaviour-policy-2022.23.pdf target=\"_blank\" class=\"about__link\">Link to anti-bullying policy</a></p>",
-            "attendanceManagement": "<p>We want our children to make the most of every day at school and to love coming to school. We are robust in our expectation of strong and consistent communication from parents in relation to any absence and are prompt in addressing any attendance concerns.</p>\n<br>\n\n<p>We value strong relationships with parents so that we are able to work together on any challenges that might impact lost attendance and lost learning.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Attendance-Policy-23-24.pdf\" target=\"_blank\" class=\"about__link\">Link to attendance policy</a></p>"
+            "childSafetyAndHappiness": "<p>We live through our Christian verse, 'Strong in our faith in God, let us consider how we may spur one another on towards love and good deeds, by encouraging one another.' (Hebrews 10:23-25) and our school values of care, courage and co-operation. They are equally fundamental in ensuring that children feel safe, secure and happy in all aspects of school life.</p>\n<br>\n<p>We know that in order to thrive, our children need secure and trusting relationships with all those around them. It is a priority for us to start to build this with children and parents, from the day they enter our school. The children are always involved in the design or development of play spaces in the school to ensure that the needs of every child are met in their time of play and social growth with their peers as well as with all children in our school.</p>\n<br>\n\n<p>Safeguarding at HTSS is robust and everyone knows that it is their responsibility to protect our children. Staff are consistent in reporting any concerns.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/HTSS-CP-and-safeguarding-policy-sept-2026.27.pdf\" target=\"_blank\" class=\"about__link\">Link to safeguarding policy</a></p>",
+            "bullyingProtection": "<p>We support children in building happy and safe relationships with all children in the school. Any behaviour that is repeated, targeted and potentially bullying is promptly responded to, ensuring all pupils are heard. Bullying behaviour is never acceptable and will always be dealt with quickly.</p>\n<br>\n\n<p>We treat children fairly and sensitively; we listen to them, we hear both sides of any disagreements, and we help children sort problems out in a way that enables resolution. We strongly promote children having a fresh start that expects learning from our mistakes.</p>\n<br>\n\n<p>We actively involve parents in any behaviour concerns and expect that school expectations are reinforced at home.</p><p><a href=https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Anti-bullying-policy.pdf target=\"_blank\" class=\"about__link\">Link to anti-bullying policy</a></p>",
+            "attendanceManagement": "<p>We want our children to make the most of every day at school and to love coming to school. We are robust in our expectation of strong and consistent communication from parents in relation to any absence and are prompt in addressing any attendance concerns.</p>\n<br>\n\n<p>We value strong relationships with parents so that we are able to work together on any challenges that might impact lost attendance and lost learning.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Attendance-Policy-December-2025.pdf\" target=\"_blank\" class=\"about__link\">Link to attendance policy</a></p>"
         },
         "achievement": {
             "academicChildSuccess": "<p>It is our priority that all children have the support they need and inspiration they deserve in order to excel in all areas of the curriculum. We achieve this through considered staff training and development in understanding the needs of our children so that lessons are engaging and adapted to ensure success every day.</p>\n<br>\n\n<p>We love reading and want our children to as well. This is why in the infants, we teach reading using a synthetic phonics programme as well as daily intensive reading using the Daily Supported Reader programme - we are successful in ensuring that the majority of our children are confident and motivated readers by the end of Key Stage One.</p>\n<br>\n\n<p>Reading confidence and achievement continue to build in Key Stage Two where specific reading skills are taught systematically using the Destination Reader programme. These practices consistently result in exceptional outcomes for all groups by the end of Year 6. We also love using books throughout the curriculum to inspire writing and to deepen knowledge.</p>\n<br>\n\n<p>In maths, we use the mastery approach to deepen mathematical understanding and confidence and to enable children to progress alongside one another. Our results reflect the success of this approach and the confidence children build in maths as they move through the school.</p>\n<br>\n\n<p>Our arts curriculum and emphasis on performance through school plays twice a year and school assemblies is fundamental in building the confidence in our children to believe that they can and do achieve well. Our commitment to employing specialists in particular subjects (art, drama, music and PE) reflects our determination that our pupils should enjoy high-quality teaching and learning in foundation subjects as well as core subjects.</p>",
@@ -6739,7 +6738,7 @@
         },
         "SEND": {
             "sendSupportInfo": "<p>Staff work closely with children, parents/carers and professionals to develop opportunities for all learners. We know that the earlier we identify special educational needs and provide support, the more successful children will be over time. We work closely with Camden SEND specialists to provide expert support and resources so as to enable all children to reach their full potential.</p>\n<br>\n\n<p>Our staff have regular training on meeting the needs of SEND learners and we are a trauma-informed school. We continuously review and adapt our environment and our offer so as to meet the needs of the children in our care. At HTSS, we actively involve parents in the planning and reviewing of progress of our children with SEND; we know that parents are the first educators of their child \u2013 we need their knowledge to plan effectively.</p>\n<br>\n\n<p>Parents and carers of children with SEND talk about how much their child \u2018enjoys school\u2019 and that Holy Trinity and S. Silas is the \u2018best environment\u2019 for their child. Many parents/carers of children with SEND talk of the \u2018dedication and care of all the staff in the school\u2019 and feel \u2018continually supported\u2019 by the school.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Inclusion-and-SEND-Policy-24.25.pdf\" target=\"_blank\" class=\"about__link\">Link to SEND policy</a></p>",
-            "inclusivePracticeInfo": "<p>At our school, we want to know all our children and their families, so we prioritise building strong and trusting relationships. We see each child as being unique and of equal value and therefore ensure the support and care we offer enables every child to be successful.</p>\n<br>\n\n<p>We have a learning environment where all children feel welcome throughout the school day. We intend that our curriculum supports teachers in delivering engaging and motivating lessons both within the classroom as well as in the wider community, giving children a wide range of trips and experiences in our vibrant city and beyond.</p>\n<br>\n\n<p>We know that the opportunities we afford through our creative arts experiences and practices raise the aspirations of all children, helping them believe that anything is possible for anyone.</p>"
+            "inclusivePracticeInfo": "<p>At our school, we want to know all our children and their families, so we prioritise building strong and trusting relationships. We see each child as being unique and of equal value and therefore ensure the support and care we offer enables every child to be successful.</p>\n<br>\n\n<p>We have a learning environment where all children feel welcome throughout the school day. We intend that our curriculum supports teachers in delivering engaging and motivating lessons both within the classroom as well as in the wider community, giving children a wide range of trips and experiences in our vibrant city and beyond.</p>\n<br>\n\n<p>We know that the opportunities we afford through our creative arts experiences and practices raise the aspirations of all children, helping them believe that anything is possible for anyone.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/our-school/school-policy/sen-information-report/\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
         }
     },
     {
@@ -6952,15 +6951,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 171,
+            "pupilsNum": 159,
             "ethnicGroupsNum": 7,
             "languagesNum": 8,
-            "SENDPercent": 18.7,
-            "BMEPercent": 83.6,
+            "SENDPercent": 15.7,
+            "BMEPercent": 87.4,
             "disadvantagedPupilsPercent": 57.7,
-            "englishAdditionalLangPercent": 49.1,
-            "absencePercent": 5.5,
-            "persistentAbsenteesPercent": 15.0,
+            "englishAdditionalLangPercent": 62.9,
+            "absencePercent": 6.4,
+            "persistentAbsenteesPercent": 26.3,
             "specificLanguages": [
                 "English",
                 "Arabic",
@@ -6982,13 +6981,12 @@
             ],
             "specificSEND": [
                 "Social, emotional and mental health",
-                "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.0,
-            "financialReserves": "\u00a379,000",
-            "changeYearReserves": "-\u00a315,200"
+            "financialReserves": "\u00a313,500",
+            "changeYearReserves": "-\u00a365,500"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is driven by our aspirational Christian vision (Isaiah 40:31). In order for our pupils to \u2018soar on wings like eagles\u2019 we focus on raising their aspirations and opening their eyes to new possibilities. This is essential if we are to foster confidence, delight and discipline in learning. Our pupils enjoy a broad and balanced curriculum that promotes \u2018life in all its fullness\u2019 (John 10:10), so that they can each reach their potential. We hope to inspire pupils by bringing them into contact with a variety of specialists and visitors, through workshops, visits, long-term collaborations and participation in performances and competitions. We take regular advantage of enrichment opportunities provided by the wealth of cultural institutions that London has to offer. We embrace excellence and academic rigor, but place it within a wider framework where pupils are also encouraged to stretch themselves spiritually, morally, imaginatively and actively.</p><p><a href=\"https://www.holytrinitynw3.co.uk/curriculum/curriculum-intent/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -7215,15 +7213,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 226,
+            "pupilsNum": 224,
             "ethnicGroupsNum": 5,
             "languagesNum": 6,
-            "SENDPercent": 27.0,
-            "BMEPercent": 57.1,
+            "SENDPercent": 27.7,
+            "BMEPercent": 62.5,
             "disadvantagedPupilsPercent": 39.9,
-            "englishAdditionalLangPercent": 42.0,
-            "absencePercent": 6.6,
-            "persistentAbsenteesPercent": 18.3,
+            "englishAdditionalLangPercent": 44.2,
+            "absencePercent": 6.8,
+            "persistentAbsenteesPercent": 22.5,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -7248,8 +7246,8 @@
             ],
             "qualifiedTeachersPercent": 88,
             "pupilAdultRatio": 7.2,
-            "financialReserves": "\u00a392,400",
-            "changeYearReserves": "-\u00a319,900"
+            "financialReserves": "-\u00a341,500",
+            "changeYearReserves": "-\u00a3133,900"
         },
         "curriculum": {
             "curriculumAim": "<p>Pupils follow an ambitious curriculum at Kentish Town CE Primary. The key knowledge that pupils need to learn is identified precisely and set out coherently. Pupils build a strong understanding and develop a problem-solving approach. For example, in mathematics, pupils can draw on their knowledge of number facts to convert and simplify fractions. The curriculum is broad so that pupils can make connections and build a strong understanding of the world around them.</p>\n<br>\n<p>Our curriculum is ambitious and very well sequenced, ensuring all children make strong progress and enjoy their learning. Children of all abilities excel across the range of their studies. Our curriculum is enriched by trips and visitors to the school. Key experiences include dance projects with The Place, a project and performance with the Primary Shakespeare Company, a trip to Paris, and a week-long residential trip in Y6. Our curriculum is well adapted to meet the needs of a range of learners, including those who are pre-verbal and have complex additional needs.</p><p><a href=\"https://www.kentishtown.camden.sch.uk/curriculum-and-ethos/curriculum-statement/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -7524,15 +7522,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 388,
+            "pupilsNum": 399,
             "ethnicGroupsNum": 9,
             "languagesNum": 12,
-            "SENDPercent": 27.1,
-            "BMEPercent": 67.3,
+            "SENDPercent": 32.6,
+            "BMEPercent": 70.2,
             "disadvantagedPupilsPercent": 44.1,
-            "englishAdditionalLangPercent": 35.1,
-            "absencePercent": 7.0,
-            "persistentAbsenteesPercent": 20.4,
+            "englishAdditionalLangPercent": 40.6,
+            "absencePercent": 6.6,
+            "persistentAbsenteesPercent": 15.7,
             "specificLanguages": [
                 "English",
                 "Portuguese",
@@ -7559,13 +7557,15 @@
                 "Any other white background"
             ],
             "specificSEND": [
+                "Specific learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
+                "Hearing impairment",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 8.6,
-            "financialReserves": "\u00a31,459,000",
+            "financialReserves": "\u00a31,396,000",
             "changeYearReserves": null
         },
         "curriculum": {
@@ -7837,15 +7837,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 594,
+            "pupilsNum": 587,
             "ethnicGroupsNum": 6,
             "languagesNum": 15,
-            "SENDPercent": 16.0,
-            "BMEPercent": 91.9,
+            "SENDPercent": 16.5,
+            "BMEPercent": 89.6,
             "disadvantagedPupilsPercent": 49.5,
-            "englishAdditionalLangPercent": 69.0,
-            "absencePercent": 5.2,
-            "persistentAbsenteesPercent": 16.9,
+            "englishAdditionalLangPercent": 65.6,
+            "absencePercent": 5.7,
+            "persistentAbsenteesPercent": 14.3,
             "specificLanguages": [
                 "English",
                 "Spanish",
@@ -7872,15 +7872,14 @@
                 "Any other ethnic group"
             ],
             "specificSEND": [
-                "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 10.1,
-            "financialReserves": "\u00a31,304,000",
-            "changeYearReserves": "\u00a3492,200"
+            "financialReserves": "\u00a31,237,500",
+            "changeYearReserves": "-\u00a366,500"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum has been carefully crafted to deliver the essential knowledge that children need. It offers a wide range of rich experiences that will help children to develop into well\u2010rounded individuals who have much to contribute to society. We focus on helping our children to grow and develop confidence, resilience and respect for others.</p>\n\n<p>We have incorporated opportunities for building character into our curriculum: through sport, creativity, performing, and coaching and leadership sessions that teach children good communication, problem solving and responsibility. Underpinning all of this is a relentless commitment to academic excellence for all children.</p>\n\n<p>Ofsted noted that 'The curriculum is highly ambitious. Pupils take part in learning with energy and enthusiasm.'</p><p><a href=\"https://www.kingsgateprimaryschool.org.uk/_schoolInformationCurriculumDocuments.php\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -8159,15 +8158,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 586,
+            "pupilsNum": 550,
             "ethnicGroupsNum": 18,
             "languagesNum": 13,
-            "SENDPercent": 8.2,
-            "BMEPercent": 74.7,
+            "SENDPercent": 8.4,
+            "BMEPercent": 74.0,
             "disadvantagedPupilsPercent": 43.4,
-            "englishAdditionalLangPercent": 46.8,
-            "absencePercent": 6.9,
-            "persistentAbsenteesPercent": 24.0,
+            "englishAdditionalLangPercent": 44.0,
+            "absencePercent": 8.9,
+            "persistentAbsenteesPercent": 28.2,
             "specificLanguages": [
                 "Akan/Twi-Fante",
                 "Albanian/Shqip",
@@ -8205,12 +8204,13 @@
             ],
             "specificSEND": [
                 "Social, emotional and mental health",
-                "Speech, language and communication needs"
+                "Speech, language and communication needs",
+                "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 96,
             "pupilAdultRatio": 9.8,
-            "financialReserves": "\u00a31,000,500",
-            "changeYearReserves": "\u00a3749,000"
+            "financialReserves": "\u00a3449,000",
+            "changeYearReserves": "-\u00a3551,500"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum centres on holistic development grounded in Christian values, fostering academic excellence, strength of character, and social justice. The school emphasizes intellectual curiosity, cooperation, and self-reflection across all Key Stages.</p>\n\n<p>Offering a broad range of subjects, including the full National Curriculum plus Latin and Drama at KS3, adding on a range of vocational options at KS4 alongside academic subjects, it encourages students to think critically, respect diverse perspectives, and develop resilience.</p>\n\n<p>Through a balanced mix of academic rigor and pastoral care, students grow in confidence and empathy, preparing for future roles as compassionate, informed leaders.</p><p><a href=\"https://www.lasainteunion.org.uk/Curriculum/Curriculum-Statement/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -8280,12 +8280,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2025401_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2025401_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 48.5 means La Sainte Union pupils averaged just below a grade 5 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 54.4 means La Sainte Union pupils averaged between a grade 5 and a grade 6 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2025401_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2025401_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -8524,15 +8524,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 812,
+            "pupilsNum": 738,
             "ethnicGroupsNum": 12,
             "languagesNum": 15,
-            "SENDPercent": 18.1,
-            "BMEPercent": 82.6,
+            "SENDPercent": 19.8,
+            "BMEPercent": 81.3,
             "disadvantagedPupilsPercent": 56.9,
-            "englishAdditionalLangPercent": 46.4,
-            "absencePercent": 7.6,
-            "persistentAbsenteesPercent": 19.5,
+            "englishAdditionalLangPercent": 43.9,
+            "absencePercent": 7.7,
+            "persistentAbsenteesPercent": 20.9,
             "specificLanguages": [
                 "Akan (Twi/Asante)",
                 "Albanian/Shqip",
@@ -8569,13 +8569,12 @@
                 "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
-                "Physical disability",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 93,
             "pupilAdultRatio": 11.6,
-            "financialReserves": "\u00a31,220,600",
-            "changeYearReserves": "\u00a3243,700"
+            "financialReserves": "\u00a3709,300",
+            "changeYearReserves": "-\u00a3511,300"
         },
         "curriculum": {
             "curriculumAim": "<p>We aim to offer a broad, balanced, relevant, differentiated, and inclusive curriculum, which is in accordance with national requirements and good practice, but has a distinctive character derived from the strengths and traditions of the school and which reflects the school\u2019s ethos and heritage.</p><p><a href=\"https://www.mariafidelis.camden.sch.uk/page/?title=Curriculum&pid=71\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -8625,12 +8624,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024652_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024652_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 41.9 means Maria Fidelis pupils averaged just above a grade 4 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 46.1 means Maria Fidelis pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024652_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024652_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -8806,15 +8805,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 388,
+            "pupilsNum": 383,
             "ethnicGroupsNum": 7,
             "languagesNum": 5,
-            "SENDPercent": 47.9,
-            "BMEPercent": 86.6,
+            "SENDPercent": 54.0,
+            "BMEPercent": 89.0,
             "disadvantagedPupilsPercent": 65.2,
             "englishAdditionalLangPercent": 61.9,
-            "absencePercent": 7.2,
-            "persistentAbsenteesPercent": 22.8,
+            "absencePercent": 7.5,
+            "persistentAbsenteesPercent": 29.2,
             "specificLanguages": [
                 "Albanian",
                 "Arabic",
@@ -8833,15 +8832,14 @@
             ],
             "specificSEND": [
                 "Specific learning difficulty",
-                "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 96,
             "pupilAdultRatio": 7.3,
-            "financialReserves": "\u00a31,008,900",
-            "changeYearReserves": "\u00a346,000"
+            "financialReserves": "\u00a3489,600",
+            "changeYearReserves": "-519400"
         },
         "curriculum": {
             "curriculumAim": "<p>We do not simply say that our curriculum is broad and balanced. It truly is. Most importantly, it is designed to inspire a love of learning, meeting the diverse needs of our pupils and providing rich opportunities for personal growth.</p>\n<br>\n\n<p>Longstanding partnerships with organisations such as The Francis Crick Institute, The Royal Academy of Music and the London School of Contemporary Dance broaden the horizons for our children. Our annual events; The Exhibition, Poetry Recital; Talent Show and Careers Fortnight give all children the opportunity to develop their talents to the full.</p><p><a href=\"https://www.netley.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -9113,15 +9111,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 320,
+            "pupilsNum": 295,
             "ethnicGroupsNum": 7,
             "languagesNum": 11,
-            "SENDPercent": 11.9,
-            "BMEPercent": 84.7,
+            "SENDPercent": 12.2,
+            "BMEPercent": 87.5,
             "disadvantagedPupilsPercent": 20.7,
-            "englishAdditionalLangPercent": 70.9,
+            "englishAdditionalLangPercent": 72.5,
             "absencePercent": 4.7,
-            "persistentAbsenteesPercent": 9.6,
+            "persistentAbsenteesPercent": 11.8,
             "specificLanguages": [
                 "English",
                 "Hebrew",
@@ -9147,12 +9145,13 @@
             "specificSEND": [
                 "Moderate learning difficulty",
                 "Social, emotional and mental health",
+                "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 11.3,
-            "financialReserves": "\u00a3148,500",
-            "changeYearReserves": "\u00a3293,600"
+            "financialReserves": "\u00a3165,200",
+            "changeYearReserves": "\u00a316,600"
         },
         "curriculum": {
             "curriculumAim": "<p>The aim of our curriculum is for pupils to have the requisite skills to be successful, independent, and motivated learners in readiness for their next stage of education. It is important that the curriculum considers the development of the whole child and not only concentrates on academic success. The curriculum at New End is designed to provide a broad and balanced education that meets the needs of all pupils and gives them the skills, knowledge, and understanding to prepare them for their next steps.</p>\n<br>\n<p>It ensures that academic success, creativity and problem solving, reliability, responsibility and resilience, as well as physical development, well-being, and mental health are key elements that support the development of the whole child and promote a positive attitude to learning. The curriculum celebrates the diversity of our community and utilises its skills, knowledge and cultural wealth while supporting the pupils\u2019 spiritual, moral, social and cultural development under the umbrella of British Values.</p>\n<br>\n<p>At New End we seek to offer wider enrichment opportunities for all children. We seek to be inclusive in our provision of enrichment activities within the classroom and in the information we offer to parents regarding opportunities beyond it. To enrich classroom learning, we try wherever possible to plan opportunities for visits and visitors. Class enrichment activities also include the involvement of every Year 5 child in The Shakespeare in Schools project each year; every child in Year 4 learning the recorder for the year; and the provision of a weekly chess lesson for every Year 2 and Year 3 child.</p>\n<br>\n<p>Specialist teachers and instructors support music, coding, physical education, French and chess. Theme weeks, whole school activities and opportunities within and outside school all enrich and develop the children\u2019s learning. After school clubs and events extend these opportunities further. The curriculum is both dynamic and adaptable, ensuring all children make progress from their various different starting points.</p>\n<br>\n<p>Children consistently achieve above national levels at the end of Key Stage 2. Excellent progress is made in reading, writing and mathematics. At New End we teach the computing curriculum in a unique way. This was recognised in our last OFSTED inspection and inspectors noted that our approach was worthy of being shared. Over ninety percent of the curriculum is covered through coding activities. As a result, children achieve beyond the expectations of the National Curriculum. There are also knock-on effects in other curriculum areas. For example, children are using negative numbers and angles earlier than expected. OFSTED stated that \"pupils' knowledge and expertise in computing are highly developed.\"</p><p><a href=\"https://www.newend.camden.sch.uk/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -9422,15 +9421,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 219,
+            "pupilsNum": 200,
             "ethnicGroupsNum": 6,
             "languagesNum": 4,
-            "SENDPercent": 25.6,
-            "BMEPercent": 68.9,
+            "SENDPercent": 24.0,
+            "BMEPercent": 75.0,
             "disadvantagedPupilsPercent": 67.4,
-            "englishAdditionalLangPercent": 34.2,
-            "absencePercent": 7.5,
-            "persistentAbsenteesPercent": 23.1,
+            "englishAdditionalLangPercent": 31.0,
+            "absencePercent": 6.8,
+            "persistentAbsenteesPercent": 19.9,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -9448,13 +9447,12 @@
             "specificSEND": [
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
-                "Multi-sensory impairment",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 8.3,
-            "financialReserves": "\u00a3141,100",
-            "changeYearReserves": "\u00a3122,500"
+            "financialReserves": "\u00a368,400",
+            "changeYearReserves": "-\u00a372,800"
         },
         "curriculum": {
             "curriculumAim": "<p>With our curriculum, we aim to provide ambitious learning opportunities, promoting achievement in every area and nurturing social, emotional and spiritual well-being.</p>\n<br>\n<p>Our curriculum equips our children with the knowledge, skills and cultural capital that they need to succeed in life. We aim to instil a lifelong love for learning by making education engaging, challenging and relevant. We strive to promote confidence and independence, encouraging our pupils to take initiative and responsibility for their learning. Importantly, we work to promote a sense of community and responsible citizenship, preparing pupils to contribute positively to society.</p>\n<br>\n<p>Our curriculum lays the groundwork for essential academic skills in reading, writing, and mathematics. This strong foundation is crucial for children's future learning and academic success.</p>\n<br>\n<p>Our carefully planned programme of visits and visitors enhances learning in the classroom by providing students with real-world experiences and insights. These opportunities help to bring the curriculum to life, making learning more engaging and relevant. Visits include The Houses of Parliament, local theatres, local art galleries and nature reserves to name just a few.</p>\n<br>\n<p>Our teachers take every opportunity to expand the general knowledge and the vocabulary of our pupils.  For example, in art they will study Picasso's Guernica, but also discuss and debate the themes of suffering and war linked to World War 1 and 2. The children will study a range of male and female artists from different cultures, time periods and backgrounds. This develops children's knowledge and helps them to explain their own thinking. Our aim is to enable our pupils to articulate their thoughts and stand up for themselves and their ideas in an appropriate way.  We believe that these things are important for children's future life chances.</p><p><a href=\"https://www.ourladys.camden.sch.uk/topic/our-curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -9727,15 +9725,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 1229,
+            "pupilsNum": 1191,
             "ethnicGroupsNum": null,
             "languagesNum": null,
-            "SENDPercent": 16.8,
-            "BMEPercent": 57.9,
+            "SENDPercent": 17.9,
+            "BMEPercent": 57.6,
             "disadvantagedPupilsPercent": 36.7,
-            "englishAdditionalLangPercent": 31.1,
-            "absencePercent": 7.2,
-            "persistentAbsenteesPercent": 20.4,
+            "englishAdditionalLangPercent": 30.9,
+            "absencePercent": 8.1,
+            "persistentAbsenteesPercent": 19.7,
             "specificLanguages": [
                 ""
             ],
@@ -9751,8 +9749,8 @@
             ],
             "qualifiedTeachersPercent": 94,
             "pupilAdultRatio": 11.1,
-            "financialReserves": "\u00a32,094,400",
-            "changeYearReserves": "\u00a3854,400"
+            "financialReserves": "\u00a31,634,200",
+            "changeYearReserves": "-\u00a3460,200"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is a vehicle for social mobility, transforming lives and communities. Our purpose is to enable every young person to discover their interests and passions, empowering them to realise their potential. We want students to think hard as critical and analytical learners. We recognise that young people want to be part of the national conversation about what constitutes powerful knowledge and we are committed to listening to their voices, which inform ongoing work on diversifying the curriculum and teaching about the issues that are important to them. Our curriculum is broad and balanced. We believe that it is important to give students the time and space to discover their individual academic interests without specialising too early.</p>\n\n<p>The Parli curriculum seeks to:</p>\n\n<ul>\n  <li>Promote a love of learning and engage students' curiosity in the wider world</li>\n  <li>Provide carefully sequenced subject schemes of learning which enable students to build confidence and deepen their knowledge and skills</li>\n  <li>Develop learners who are literate, numerate and able to communicate their learning with a variety of audiences, supporting and challenging one another</li>\n  <li>Develop learners who use their knowledge and skills to be creative, inventive and resourceful</li>\n  <li>Provide opportunities to investigate problems and find solutions</li>\n  <li>Strengthen resilience and build independence through the skilful use of assessment, support and high challenge</li>\n  <li>Actively teach students to make healthy, safe and moral choices, providing physical and mental well-being and valuing diversity</li>\n  <li>Enable all students to succeed and benefit from equality of opportunity; build social and cultural understanding; nurture active citizenship and deliver social justice in today's world</li>\n</ul>\n\n<p><strong>Flying High:</strong> We offer a broad, high challenge academic curriculum with strong achievement in Maths, English, Science, Geography, History and Modern Foreign Languages.</p>\n\n<p><strong>Creativity:</strong> Students enjoy creative subjects and we are proud of curriculum projects developed through Camden STEAM. Industry partnerships have inspired many of our girls to explore the world of Design, Engineering and Architecture with Arkwright scholarships and prestigious university destinations.</p>\n\n<p><strong>Developing Global Citizens:</strong> Citizenship is a unique curriculum strength taught to all students at KS3. Opportunities for social action and leadership include the First Give programme, the Jack Petchey Speak Out competition and Debate Mate. Many students go on to study Citizenship at GCSE with very strong outcomes.</p><p><a href=\"https://www.parliamenthill.camden.sch.uk/Learning--Curriculum/Curriculum-KS4/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -9815,12 +9813,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024166_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024166_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 56.9 means Parliament Hill pupils averaged between a grade 5 and a grade 6 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 58.6 means Parliament Hill pupils averaged just below a grade 6 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024166_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024166_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -10020,15 +10018,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 429,
+            "pupilsNum": 414,
             "ethnicGroupsNum": 13,
             "languagesNum": 17,
-            "SENDPercent": 24.9,
-            "BMEPercent": 82.3,
+            "SENDPercent": 28.7,
+            "BMEPercent": 82.6,
             "disadvantagedPupilsPercent": 36.5,
-            "englishAdditionalLangPercent": 52.9,
-            "absencePercent": 6.0,
-            "persistentAbsenteesPercent": 17.6,
+            "englishAdditionalLangPercent": 47.8,
+            "absencePercent": 5.2,
+            "persistentAbsenteesPercent": 13.9,
             "specificLanguages": [
                 "English",
                 "Somali",
@@ -10070,8 +10068,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 8.7,
-            "financialReserves": "\u00a370,700",
-            "changeYearReserves": "-\u00a348,100"
+            "financialReserves": "\u00a3167,900",
+            "changeYearReserves": "\u00a397,200"
         },
         "curriculum": {
             "curriculumAim": "<p>The aim of our curriculum is to produce happy, creative, confident and successful children who are ready for the next stage of their education. We want our children to leave us as lifelong learners with excellent maths and English skills and a broad knowledge of the arts, sciences, humanities and wider curriculum.</p>\n\n<p>We work hard to forge links with local museums and places of interest whilst also making sure that our pupils give back to the community.</p><p><a href=\"https://www.primrosehill.camden.sch.uk/school-information/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -10345,15 +10343,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 1086,
+            "pupilsNum": 1050,
             "ethnicGroupsNum": null,
             "languagesNum": null,
-            "SENDPercent": 19.2,
-            "BMEPercent": 94.1,
+            "SENDPercent": 19.7,
+            "BMEPercent": 93.2,
             "disadvantagedPupilsPercent": 66.0,
-            "englishAdditionalLangPercent": 48.3,
-            "absencePercent": 12.0,
-            "persistentAbsenteesPercent": 41.5,
+            "englishAdditionalLangPercent": 40.7,
+            "absencePercent": 10.4,
+            "persistentAbsenteesPercent": 33.3,
             "specificLanguages": [
                 ""
             ],
@@ -10363,6 +10361,7 @@
             "specificSEND": [
                 "Specific learning difficulty",
                 "Moderate learning difficulty",
+                "Profound and multiple learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Physical disability",
@@ -10370,8 +10369,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.5,
-            "financialReserves": "\u00a31,007,000",
-            "changeYearReserves": "-\u00a3457,000"
+            "financialReserves": "\u00a3725,700",
+            "changeYearReserves": "-\u00a3281,400"
         },
         "curriculum": {
             "curriculumAim": "<p>Our aim is to develop students who have limitless aspirations and are equipped to be successful in any path they choose. To that end, we offer a broad, balanced curriculum that ensures students master the relevant knowledge, concepts and skills of a wide range of disciplines, whilst fostering a life-long love of learning.</p>\n\n<p>Ours is a responsive and challenging curriculum with sufficient flexibility to meet the needs of all our students and ensure they are given the opportunity to fulfil their potential. Students can expect to receive feedback which enables them to grow, develop resilience and reach the highest standards. They can expect to be challenged and encouraged to be independent and take risks in their learning.</p>\n\n<p>Enrichment opportunities are built into our curriculum to allow our students to experience and participate in a broad range of cultural pursuits, engendering in them an appreciation of human creativity and achievement.</p>\n\n<p>Regent High School places great importance on working closely with the parents and carers of all our students. Our teachers have a responsibility to establish home-school links which we believe assist in each child\u2019s development at school. Families will have opportunities throughout the year to meet with school staff to discuss progress and welfare. The school has also produced family guides to support learning in each year group. These can be accessed here:</p>\n<br>\n<p><a href=\"https://www.regenthighschool.org.uk/Parents/How-Will-I-Know-How-My-Child-is-Getting-on/\" target=\"_blank\">Family guides to learning</a></p><p><a href=\"https://www.regenthighschool.org.uk/Our-curriculum-intent/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -10423,12 +10422,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024196_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024196_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 42.6 means Regent High pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 44.3 means Regent High pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024196_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024196_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -10663,15 +10662,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 392,
+            "pupilsNum": 375,
             "ethnicGroupsNum": null,
             "languagesNum": null,
-            "SENDPercent": 34.4,
-            "BMEPercent": 88.3,
+            "SENDPercent": 36.8,
+            "BMEPercent": 89.1,
             "disadvantagedPupilsPercent": 53.7,
-            "englishAdditionalLangPercent": 75.0,
-            "absencePercent": 7.5,
-            "persistentAbsenteesPercent": 25.2,
+            "englishAdditionalLangPercent": 74.9,
+            "absencePercent": 6.8,
+            "persistentAbsenteesPercent": 19.2,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -10685,15 +10684,15 @@
                 "White British"
             ],
             "specificSEND": [
-                "Specific learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
+                "Hearing impairment",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 96,
             "pupilAdultRatio": 7.0,
-            "financialReserves": "\u00a3287,200",
-            "changeYearReserves": "\u00a3682,000"
+            "financialReserves": "\u00a3165,200",
+            "changeYearReserves": "-\u00a3122,100"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum has been designed to enable every child to succeed academically and reach their potential whilst developing as individuals who are ready and prepared for the world ahead of them, from the next stage of their education and beyond to employment and to living in their local and global community.</p>\n\n<p>We provide a broad and rich curriculum so children can make positive choices about their education, social and working life. Children learn through themes and first-hand experiences which are enriched through partnerships with artists, musicians, chefs and employers to enrich their experiences and aspire to greatness.</p>\n\n<p>At the heart of our curriculum is the commitment to prepare children for their future life chances, giving them the confidence and skills that is their social and cultural capital.</p><p><a href=\"https://www.rhylprim.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -10954,12 +10953,12 @@
             "pupilsNum": 379,
             "ethnicGroupsNum": 7,
             "languagesNum": 10,
-            "SENDPercent": 25.9,
-            "BMEPercent": 97.6,
+            "SENDPercent": 30.1,
+            "BMEPercent": 98.2,
             "disadvantagedPupilsPercent": 56.5,
-            "englishAdditionalLangPercent": 90.2,
-            "absencePercent": 5.9,
-            "persistentAbsenteesPercent": 16.3,
+            "englishAdditionalLangPercent": 89.7,
+            "absencePercent": 6.1,
+            "persistentAbsenteesPercent": 19.6,
             "specificLanguages": [
                 "Bengali",
                 "Somali",
@@ -10988,8 +10987,8 @@
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 9.2,
-            "financialReserves": "\u00a3377,100",
-            "changeYearReserves": "-\u00a3127,800"
+            "financialReserves": "\u00a3112,200",
+            "changeYearReserves": "-\u00a3264,900"
         },
         "curriculum": {
             "curriculumAim": "<p>At Richard Cobden, learning is our priority; whether it is academic learning, learning in the Arts and Physical Education, learning to be a good citizen, learning to triumph over challenges, or learning to respect ourselves and others.</p>\n<br>\n\n<p>We provide our children with an engaging, knowledge-rich, and progressive curriculum. Our curriculum has been purposefully designed to ignite children\u2019s interests and connect them to the world around them.</p>\n<br>\n\n<p>Substantive and disciplinary knowledge has been identified for each subject area and carefully sequenced to allow children to deepen their subject knowledge and develop disciplinary skills.</p>\n<br>\n\n<p>Our curriculum is enriched with well-planned trips, workshops, and experiences which are closely linked to the curriculum objectives. These ensure that our children develop the confidence to connect with the opportunities, experiences, and resources within our locality and beyond \u2013 enabling them to view themselves as important contributors and influencers of their environment.</p><p><a href=\"https://www.rcobden.camden.sch.uk/page/?title=Curriculum+Statement&pid=48\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -11246,13 +11245,13 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 19,
+            "pupilsNum": 20,
             "ethnicGroupsNum": 9,
             "languagesNum": null,
             "SENDPercent": 100.0,
-            "BMEPercent": 63.2,
+            "BMEPercent": 65.0,
             "disadvantagedPupilsPercent": 100.0,
-            "englishAdditionalLangPercent": 36.8,
+            "englishAdditionalLangPercent": 30.0,
             "absencePercent": null,
             "persistentAbsenteesPercent": null,
             "specificLanguages": [
@@ -11274,8 +11273,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 0.6,
-            "financialReserves": "\u00a31,000",
-            "changeYearReserves": "-\u00a3152,400"
+            "financialReserves": "-\u00a310,600",
+            "changeYearReserves": "-\u00a311,700"
         },
         "curriculum": {
             "curriculumAim": "<p>The Robson House curriculum is divided into key areas, which together represent a holistic view of child development. We recognise the importance of teaching some skills sequentially and creating strong foundations for learning based on the key areas detailed on the roots and trunk of our learning tree. However, we view learning as a cyclical process where skills are being continually developed across all the key areas detailed below. In this way we are able to create highly individualised programmes of learning which carefully match the needs of each child and enable them to reach their full potential.</p>\n<br>\n<p>Due to the highly individual needs of the children in our care, we have designed a curriculum which is flexible enough to meet these needs but rigorous enough to reinforce the high expectations which we have for them. We place a great emphasis on creativity, with each class focusing on a specific topic each half term. Teachers have the freedom to respond to the interests and needs of their classes within a topic framework, which ensures that the curriculum is inspiring whilst remaining broad and ambitious.</p>\n<br>\n<p>Children access a wide range of subject areas and links are continually made between them to ensure that children can make connections and develop a greater depth of understanding. Learning is further enriched through an extensive programme of trips, expert visitors, immersion days/weeks and the celebration of special events and traditions. Children are given equal opportunity to take part in all aspects of school life and are encouraged to take ownership of their learning and the school environment in many ways, including through our School Council.</p>\n<br>\n<p>As many of our children arrive at Robson House with needs relating to their social, emotional or mental wellbeing we have structured our curriculum in a way that allows sufficient emphasis to be placed on these areas. All children benefit from a comprehensive programme of activities which prioritise their physical and emotional wellbeing such as daily fitness, Zones of Regulation work and Mindfulness sessions. This is further enhanced through integrated therapy and an in depth PSHE and Citizenship curriculum. Children are also given regular opportunities to develop their communication and language skills, as we recognise these are fundamental to the child being able to access the curriculum and maximise their learning opportunities. We believe that when children have a solid foundation in these core areas they are better able to develop their social and learning behaviours; removing previous limitations on their learning and empowering them to achieve their true potential.</p><p><a href=\"https://www.robsonhouse.org.uk/?page_id=602\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -11540,15 +11539,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 301,
+            "pupilsNum": 279,
             "ethnicGroupsNum": 6,
             "languagesNum": 11,
-            "SENDPercent": 18.6,
-            "BMEPercent": 69.4,
+            "SENDPercent": 16.1,
+            "BMEPercent": 64.5,
             "disadvantagedPupilsPercent": 40.8,
-            "englishAdditionalLangPercent": 52.8,
-            "absencePercent": 5.9,
-            "persistentAbsenteesPercent": 14.3,
+            "englishAdditionalLangPercent": 49.1,
+            "absencePercent": 5.5,
+            "persistentAbsenteesPercent": 13.4,
             "specificLanguages": [
                 "English",
                 "Tagalog",
@@ -11578,8 +11577,8 @@
             ],
             "qualifiedTeachersPercent": 95,
             "pupilAdultRatio": 11.2,
-            "financialReserves": "\u00a3218,500",
-            "changeYearReserves": "-\u00a3113,900"
+            "financialReserves": "\u00a3127,900",
+            "changeYearReserves": "-\u00a390,600"
         },
         "curriculum": {
             "curriculumAim": "<p>At Rosary, our vision is for children to leave empowered with the knowledge and cultural capital needed to be resilient, successful, and responsible citizens. We offer a broad, balanced curriculum with clear frameworks outlining what children will know, understand, and be able to do by the end of their journey with us. Catholic Social Teaching is integrated throughout our topics, skilfully promoted by our Mini Vinnie Pupil Chaplaincy Team.</p>\n<br>\n\n<p>Our curriculum is designed around subject disciplines, assessing and building on prior learning with clear milestones at the end of each phase. For each subject, we map out key learning objectives, ensuring children acquire essential knowledge by the time they leave our school.</p>\n<br>\n\n<p>We believe that deeper learning occurs through enquiry, first-hand experiences, direct teaching, and enrichment opportunities. Children are encouraged to ask questions, make connections, and engage in cooperative learning through Kagan Structures, which promote collaboration and essential social skills.</p><p><a href=\"https://www.rosary.camden.sch.uk/Learning/Curriculum-Subjects/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -11805,10 +11804,10 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 76,
+            "pupilsNum": 48,
             "ethnicGroupsNum": null,
             "languagesNum": null,
-            "SENDPercent": 39.5,
+            "SENDPercent": 77.1,
             "BMEPercent": null,
             "disadvantagedPupilsPercent": 8.6,
             "englishAdditionalLangPercent": null,
@@ -11825,8 +11824,8 @@
             ],
             "qualifiedTeachersPercent": null,
             "pupilAdultRatio": null,
-            "financialReserves": "\u00a3220,700",
-            "changeYearReserves": "\u00a3124,800"
+            "financialReserves": "\u00a3220,500",
+            "changeYearReserves": "-\u00a3300"
         },
         "curriculum": {
             "curriculumAim": "<p>The first aim of the school's curriculum is to support students to successfully re-engage in learning which, in almost all cases, has suffered significant disruption.</p>\n<br>\n<p>We have a highly personalised approach to curriculum design, which ranges from interest-led strategies to a more formal timetable. Such an approach allows for greater flexibility, which places individual learning preferences at the heart of their school experience.</p>\n<br>\n<p>This increased ownership helps to create a long-term, sustainable plan for re-engagement, which maximises the likelihood of success, in both an academic and wellbeing sense.</p><p><a href=\"https://www.royalfree.camden.sch.uk/page/?title=Curriculum&pid=47\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -12089,15 +12088,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 92,
+            "pupilsNum": 81,
             "ethnicGroupsNum": 4,
             "languagesNum": 2,
-            "SENDPercent": 28.3,
-            "BMEPercent": 79.3,
+            "SENDPercent": 35.8,
+            "BMEPercent": 76.5,
             "disadvantagedPupilsPercent": 65.2,
-            "englishAdditionalLangPercent": 43.5,
-            "absencePercent": 8.1,
-            "persistentAbsenteesPercent": 24.7,
+            "englishAdditionalLangPercent": 59.3,
+            "absencePercent": 8.4,
+            "persistentAbsenteesPercent": 35.3,
             "specificLanguages": [
                 "English",
                 "Bengali"
@@ -12115,8 +12114,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 5.4,
-            "financialReserves": "\u00a3339,000",
-            "changeYearReserves": "\u00a370,400"
+            "financialReserves": "\u00a3111,000",
+            "changeYearReserves": "-\u00a3228,000"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum contains the knowledge that we have identified as essential in our school, taking cultural capital into account. These have been carefully crafted for each subject, identifying knowledge and skills and breaking them down to ensure sequential, layered knowledge acquisition.</p>\n\n<p>The curriculum is sequenced and progressive so that children can systematically accumulate knowledge which becomes embedded in their long-term memory and make meaningful connections in their learning.</p>\n\n<p>The promotion of strong oracy skills is a priority for our children. This focus runs throughout our curriculum, because children must be able to talk about what they have learned in a knowledgeable and articulate way, engaging in meaningful, collaborative discussions.</p>\n\n<p>Reading is the gateway to pupils\u2019 learning. To ensure all our pupils are able to access the full curriculum, we therefore place a strong focus on oracy, early reading and vocabulary development right from their points of entry.</p><p><a href=\"https://www.stalbanscamden.co.uk/topic/our-curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -12389,15 +12388,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 204,
+            "pupilsNum": 203,
             "ethnicGroupsNum": 6,
             "languagesNum": 10,
-            "SENDPercent": 15.2,
-            "BMEPercent": 71.6,
+            "SENDPercent": 15.3,
+            "BMEPercent": 77.3,
             "disadvantagedPupilsPercent": 42.9,
-            "englishAdditionalLangPercent": 53.4,
-            "absencePercent": 5.3,
-            "persistentAbsenteesPercent": 16.5,
+            "englishAdditionalLangPercent": 59.6,
+            "absencePercent": 4.7,
+            "persistentAbsenteesPercent": 13.9,
             "specificLanguages": [
                 "Albanian",
                 "Amharic",
@@ -12424,8 +12423,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 12.9,
-            "financialReserves": "-\u00a389,200",
-            "changeYearReserves": "\u00a337,800"
+            "financialReserves": "-\u00a3136,700",
+            "changeYearReserves": "-\u00a347,400"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is ambitious and engaging. We routinely teach children from Year 1 and upwards content that is beyond and above the National Curriculum in ambition and content. Some of the curriculum written for our children is specifically tailored to their needs and socio-economic context. Ofsted stated that the curriculum is, \"Outstanding.\" Lead teachers from our partnership write and regularly update the lesson plans that the teachers use. For example, our Keeping Safe curriculum is much wider than the National Curriculum because the children are living in the centre of Kilburn and must learn to keep themselves safe. Our Equalities curriculum is wide-ranging, so that the children can understand that they have a voice and can make a difference in the world. Our Social Justice work in the curriculum supports the children to understand that social mobility is available to them.</p>\n<br>\n<p>Our curriculum is well planned and written by experts in our school partnership. We take what is in the National Curriculum and plan sequences of lessons which build week by week and year by year to enable the children to learn, to remember, and to feel proud and clever with what they know. The curriculum is enriched with practical activities and discussions. Our lessons include skills that can be developed. For example, in art, children have a series of lessons each year that enable them to practice skills in sculpture, drawing, or painting and build up their confidence so that they can have the brilliant outcome of a fabulous sculpture or wonderful drawing. Nothing is left to chance; planning and reviewing are a regular part of what we do well. Pupils make sophisticated links between different pieces of learning. We have a strong programme of continual professional development that ensures our teachers are always improving their skills and effectiveness.</p>\n<br>\n<p>Our curriculum is fun and engaging. We consider London to be our classroom. We include at least six visits and visitors for every class each year that link to our curriculum learning. In this way, our curriculum is enriched, and the learning is memorable for the children. We take every opportunity to teach the children the best of what is thought and said. For example, in music, they learn about Mozart but also Stormzy; in art, about Van Gogh but also O'Keeffe. Our pupils learn to make sophisticated links between different pieces of learning.</p>\n<br>\n<p>Our teachers take every opportunity to expand the general knowledge and vocabulary of our pupils. For example, in art, they will study Picasso's <i>Guernica</i>, but also discuss and debate the themes of suffering and war linked to World War I and II. The children will study a range of male and female artists from different cultures, time periods, and backgrounds. Every teacher takes every opportunity to explain and discuss vocabulary and general knowledge. This develops children's knowledge and helps them to explain their own thinking. For example, in mathematics, when learning the 8 times table in Year 3, the teacher will simply but effectively explain the prefix \"oct,\" as in octopus, octagon, and October. Our aim is to enable our pupils to articulate their thoughts and stand up for themselves and their ideas in an appropriate way. We believe that these things are important for children's future life chances.</p><p><a href=\"https://www.steugene.camden.sch.uk/topic/our-curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -12693,15 +12692,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 197,
+            "pupilsNum": 190,
             "ethnicGroupsNum": 7,
             "languagesNum": 6,
-            "SENDPercent": 23.9,
-            "BMEPercent": 84.8,
+            "SENDPercent": 22.6,
+            "BMEPercent": 87.9,
             "disadvantagedPupilsPercent": 36.8,
-            "englishAdditionalLangPercent": 47.7,
-            "absencePercent": 6.5,
-            "persistentAbsenteesPercent": 23.7,
+            "englishAdditionalLangPercent": 43.7,
+            "absencePercent": 6.4,
+            "persistentAbsenteesPercent": 16.5,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -12720,15 +12719,14 @@
                 "Any Other Mixed Background "
             ],
             "specificSEND": [
-                "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 91,
             "pupilAdultRatio": 10.0,
-            "financialReserves": "\u00a364,000",
-            "changeYearReserves": "\u00a310,600"
+            "financialReserves": "\u00a331,100",
+            "changeYearReserves": "-\u00a332,800"
         },
         "curriculum": {
             "curriculumAim": "<p>Our well-sequenced curriculum equips our children with the knowledge, skills and cultural capital that they need to succeed in life. In addition, each term we pause the usual curriculum for a week in order for everyone to take part in a Whole School Project Studies. In the recent past these have included Looking After Our World Studies, Equality Studies, Social Justice Studies and Keeping Safe Studies.</p>\n\n<p>These special studies weeks enable pupils to develop a deeper understanding and awareness of current issues and topics encouraging them to think about citizenship and their own contribution to society.</p><p><a href=\"https://www.stgeorge.camden.sch.uk/page/?title=Curriculum&pid=9\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -12973,15 +12971,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 148,
+            "pupilsNum": 133,
             "ethnicGroupsNum": 12,
             "languagesNum": 9,
-            "SENDPercent": 23.0,
-            "BMEPercent": 61.5,
+            "SENDPercent": 23.3,
+            "BMEPercent": 62.4,
             "disadvantagedPupilsPercent": 44.6,
-            "englishAdditionalLangPercent": 41.2,
-            "absencePercent": 7.3,
-            "persistentAbsenteesPercent": 26.4,
+            "englishAdditionalLangPercent": 43.6,
+            "absencePercent": 6.4,
+            "persistentAbsenteesPercent": 23.9,
             "specificLanguages": [
                 "English",
                 "Tigrinya",
@@ -13014,8 +13012,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 12.6,
-            "financialReserves": "-\u00a3197,000",
-            "changeYearReserves": "\u00a339,600"
+            "financialReserves": "-\u00a3418,400",
+            "changeYearReserves": "-\u00a3221,400"
         },
         "curriculum": {
             "curriculumAim": "<p>With our curriculum, we aim to provide ambitious learning opportunities, promoting achievement in every area and nurturing social, emotional, and spiritual well-being.</p>\n\n<p>Our curriculum equips our children with the knowledge, skills, and cultural capital that they need to succeed in life. We aim to instil a lifelong love for learning by making education engaging, challenging, and relevant.</p>\n\n<p>We strive to promote confidence and independence, encouraging students to take initiative and responsibility for their learning. Importantly, we work to foster a sense of community and responsible citizenship, preparing students to contribute positively to society.</p>\n\n<h3>Strong Academic Foundation</h3>\n<p>Our curriculum lays the groundwork for essential academic skills in reading, writing, and mathematics. This strong foundation is crucial for children's future learning and academic success.</p>\n\n<h3>Building Character</h3>\n<p>We focus on helping our children to grow and develop character, resilience, and inner discipline through making choices, taking responsibility, and being honest with themselves and others.</p>\n\n<p>In order to achieve this, we have incorporated opportunities for building character into our curriculum, including:</p>\n<ul>\n    <li>Sport</li>\n    <li>Creativity</li>\n    <li>Performing</li>\n    <li>The world of work</li>\n    <li>Membership</li>\n</ul>\n\n<p>This provides pupils with the inner resources and confidence to tackle the frustrations and setbacks that are part and parcel of life.</p>\n\n<p>As our children gain confidence, knowledge, and skills, we hope that they will go on to become compassionate, well-balanced lifelong learners. We support them in taking their place in society as active citizens, economically independent, exemplifying the British Values of equality, tolerance, democracy, individual liberty, and rule of law.</p>\n\n<h3>Enriching Experiences</h3>\n<p>Our carefully planned programme of visits and visitors enhances learning in the classroom by providing students with real-world experiences and insights. These opportunities help to bring the curriculum to life, making learning more engaging and relevant.</p>\n\n<p>Visits include:</p>\n<ul>\n    <li>The Houses of Parliament</li>\n    <li>Local theatres</li>\n    <li>Local art galleries</li>\n    <li>Nature reserves</li>\n</ul>\n\n<p>These visits, among many others, broaden pupils' horizons and make their learning truly memorable.</p><p><a href=\"https://st-josephs.islington.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -13218,15 +13216,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 90,
+            "pupilsNum": 97,
             "ethnicGroupsNum": 9,
             "languagesNum": 8,
-            "SENDPercent": 10.0,
-            "BMEPercent": 71.1,
+            "SENDPercent": 11.3,
+            "BMEPercent": 72.2,
             "disadvantagedPupilsPercent": 28.0,
-            "englishAdditionalLangPercent": 25.6,
-            "absencePercent": 4.6,
-            "persistentAbsenteesPercent": 12.8,
+            "englishAdditionalLangPercent": 42.3,
+            "absencePercent": 5.0,
+            "persistentAbsenteesPercent": 4.9,
             "specificLanguages": [
                 "English",
                 "Arabic",
@@ -13253,7 +13251,7 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.9,
-            "financialReserves": "\u00a3240,000",
+            "financialReserves": null,
             "changeYearReserves": null
         },
         "curriculum": {
@@ -13517,15 +13515,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 190,
+            "pupilsNum": 178,
             "ethnicGroupsNum": 6,
             "languagesNum": 4,
-            "SENDPercent": 26.3,
-            "BMEPercent": 70.0,
+            "SENDPercent": 32.6,
+            "BMEPercent": 68.5,
             "disadvantagedPupilsPercent": 68.0,
-            "englishAdditionalLangPercent": 30.0,
-            "absencePercent": 5.2,
-            "persistentAbsenteesPercent": 12.3,
+            "englishAdditionalLangPercent": 29.2,
+            "absencePercent": 5.5,
+            "persistentAbsenteesPercent": 17.6,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -13541,14 +13539,14 @@
                 "Black Congolese"
             ],
             "specificSEND": [
-                "Specific learning difficulty",
+                "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 8.9,
-            "financialReserves": "\u00a3608,000",
-            "changeYearReserves": "\u00a3228,400"
+            "financialReserves": "\u00a3629,400",
+            "changeYearReserves": "\u00a321,400"
         },
         "curriculum": {
             "curriculumAim": "<p>Our distinctive school Vision and Values inform all aspects of our work. Underpinned by high expectations, our bespoke curriculum is carefully crafted and aspirational; providing all children with the opportunity to attain high academic standards and develop the secure personal skills and attributes necessary to become life-long learners.</p>\n\n<p>Reading is the cornerstone of the broader curriculum and from the Early Years, children develop a secure body of knowledge and skills across every subject, including Spanish, enabling them to be very well prepared for every next step in their education.</p>\n\n<p>Our children learn how to stay safe, make sensible choices, and be good citizens.</p>\n\n<p>We are highly ambitious for pupils with SEND and offer carefully considered bespoke support. Our children enjoy coming to school to benefit from the wide range of exciting activities the school provides.</p><p><a href=\"https://www.stmp.camden.sch.uk/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -13818,15 +13816,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 229,
+            "pupilsNum": 217,
             "ethnicGroupsNum": 5,
             "languagesNum": 5,
-            "SENDPercent": 19.2,
-            "BMEPercent": 81.7,
+            "SENDPercent": 17.1,
+            "BMEPercent": 83.4,
             "disadvantagedPupilsPercent": 54.3,
-            "englishAdditionalLangPercent": 63.3,
-            "absencePercent": 6.4,
-            "persistentAbsenteesPercent": 16.0,
+            "englishAdditionalLangPercent": 63.6,
+            "absencePercent": 7.3,
+            "persistentAbsenteesPercent": 23.6,
             "specificLanguages": [
                 "English",
                 "Bengali",
@@ -13842,15 +13840,14 @@
                 "Black African or Black British African"
             ],
             "specificSEND": [
-                "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 12.3,
-            "financialReserves": "\u00a362,900",
-            "changeYearReserves": "\u00a323,700"
+            "financialReserves": "\u00a311,000",
+            "changeYearReserves": "-\u00a352,000"
         },
         "curriculum": {
             "curriculumAim": "<p>Our well-sequenced curriculum equips our children with the knowledge, skills and cultural capital that they need to succeed in life.</p>\n<br>\n\n<p>In addition, each term we pause the usual curriculum for a week in order for everyone to take part in a Whole School Project Studies. In the recent past these have included Looking After Our World Studies, Equality Studies, Social Justice Studies and Keeping Safe Studies.</p>\n<br>\n\n<p>These special studies weeks enable pupils to develop a deeper understanding and awareness of current issues and topics encouraging them to think about citizenship and their own contribution to society.</p><p><a href=\"https://www.stmarykilburn.camden.sch.uk/page/?title=Curriculum&pid=9\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -14115,15 +14112,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 121,
+            "pupilsNum": 114,
             "ethnicGroupsNum": 8,
             "languagesNum": 6,
             "SENDPercent": 29.8,
-            "BMEPercent": 74.4,
+            "BMEPercent": 71.9,
             "disadvantagedPupilsPercent": 57.8,
-            "englishAdditionalLangPercent": 47.9,
-            "absencePercent": 7.2,
-            "persistentAbsenteesPercent": 24.1,
+            "englishAdditionalLangPercent": 48.2,
+            "absencePercent": 6.3,
+            "persistentAbsenteesPercent": 17.8,
             "specificLanguages": [
                 "English",
                 "Spanish",
@@ -14144,13 +14141,12 @@
             ],
             "specificSEND": [
                 "Social, emotional and mental health",
-                "Speech, language and communication needs",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 10.3,
-            "financialReserves": "-\u00a3109,200",
-            "changeYearReserves": "-\u00a3299,000"
+            "financialReserves": "-\u00a387,300",
+            "changeYearReserves": "\u00a321,900"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is broad and balanced. We aim to provide ambitious learning opportunities, promoting achievement in every area and nurturing social, emotional and spiritual well-being.</p>\n<br>\n<p>Our curriculum equips our children with the knowledge, skills and cultural capital that they need to succeed in life. We aim to instil a lifelong love for learning by making education engaging, challenging and relevant.</p>\n<br>\n<p>We strive to promote confidence and independence, encouraging students to take initiative and responsibility for their learning. Importantly, we work to promote a sense of community and responsible citizenship, preparing students to contribute positively to society.</p>\n<br>\n<p>Our curriculum lays the groundwork for essential academic skills in reading, writing, and mathematics. This strong foundation is crucial for children's future learning and academic success.</p>\n<br>\n<p>We focus on helping our children to grow and develop character, resilience and inner discipline through making choices, taking responsibility and being honest with themselves and others. In order to achieve this, we have incorporated opportunities for building character into our curriculum, including: sport, creativity, performing, the world of work and membership. This provides pupils with the inner resources and confidence to tackle the frustrations and setbacks that are part and parcel of life.</p>\n<br>\n<p>As our children gain confidence, knowledge and skills we hope that they will go on to become compassionate, well-balanced life-long learners. We support them in taking their place in society as active citizens, economically independent, exemplifying the British Values of equality, tolerance, democracy, individual liberty and rule of law.</p>\n<br>\n<p>Our carefully planned programme of visits and visitors enhances learning in the classroom by providing students with real-world experiences and insights. These opportunities help to bring the curriculum to life, making learning more engaging and relevant. Visits include The Houses of Parliament, local theatres, local art galleries and nature reserves to name just a few.</p><p><a href=\"https://www.stpatricks.camden.sch.uk/page/?title=Our+Curriculum&pid=174\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -14416,15 +14412,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 187,
+            "pupilsNum": 174,
             "ethnicGroupsNum": 5,
             "languagesNum": 4,
-            "SENDPercent": 15.0,
-            "BMEPercent": 63.1,
+            "SENDPercent": 18.4,
+            "BMEPercent": 67.2,
             "disadvantagedPupilsPercent": 36.1,
-            "englishAdditionalLangPercent": 31.6,
-            "absencePercent": 5.6,
-            "persistentAbsenteesPercent": 15.3,
+            "englishAdditionalLangPercent": 35.1,
+            "absencePercent": 4.6,
+            "persistentAbsenteesPercent": 11.0,
             "specificLanguages": [
                 "English",
                 "Japanese",
@@ -14446,8 +14442,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 9.3,
-            "financialReserves": "\u00a3219,300",
-            "changeYearReserves": "\u00a3111,300"
+            "financialReserves": "\u00a3206,500",
+            "changeYearReserves": "-\u00a312,700"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum has its origins in the National Curriculum for schools in England. The school offers a broad and balanced curriculum with a clear focus on subjects as discrete units. Units of work ensure sequential, layered knowledge acquisition, with each piece of learning in different subjects building on previous ones.</p>\n\n<p>St Paul's Primary School is a literacy rich learning environment that celebrates and encourages oracy in the early years and beyond. We recognise reading as the gateway to pupil learning and so we place a strong focus on early reading and vocabulary development from the beginning of a child's career in school. Over the next year we will be putting greater emphasis into our curriculum for all classes on looking after our environment and gardening.</p><p><a href=\"https://www.stpauls.camden.sch.uk/Learning/Integrated-curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -14480,7 +14476,7 @@
                     "chartTitle": "% Reaching expected standard in reading, writing & maths at end of primary (over time):",
                     "chartImg": "../assets/imgs/charts/2023568_chart_ks2_rwm.png",
                     "chartComparationImg": "../assets/imgs/charts/2023568_chart_ks2_rwm_school_only.png",
-                    "chartDescription": ""
+                    "chartDescription": "Attainment outcomes should be considered in the context of a small cohort with above-average levels of SEND, disadvantage and mobility, including several pupils new to English and to the UK education system."
                 }
             ],
             "chartsProm": [
@@ -14722,15 +14718,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 263,
+            "pupilsNum": 264,
             "ethnicGroupsNum": 7,
             "languagesNum": 4,
             "SENDPercent": 100.0,
-            "BMEPercent": 84.4,
+            "BMEPercent": 85.2,
             "disadvantagedPupilsPercent": 50.4,
-            "englishAdditionalLangPercent": 44.6,
-            "absencePercent": 13.9,
-            "persistentAbsenteesPercent": 39.5,
+            "englishAdditionalLangPercent": 46.6,
+            "absencePercent": 13.7,
+            "persistentAbsenteesPercent": 41.8,
             "specificLanguages": [
                 "Arabic ",
                 "Bengali",
@@ -14747,6 +14743,7 @@
                 "White European"
             ],
             "specificSEND": [
+                "Moderate learning difficulty",
                 "Severe learning difficulty",
                 "Profound and multiple learning difficulty",
                 "Speech, language and communication needs",
@@ -14754,8 +14751,8 @@
             ],
             "qualifiedTeachersPercent": 97,
             "pupilAdultRatio": 1.8,
-            "financialReserves": "\u00a31,203,900",
-            "changeYearReserves": "-\u00a3449,900"
+            "financialReserves": "\u00a3703,000",
+            "changeYearReserves": "-\u00a3500,900"
         },
         "curriculum": {
             "curriculumAim": "<p>Our curriculum is built around our values of Inclusion, Nurture, and Inspiration. It's designed to help our pupils grow in independence, to make choices and self-advocate, and to build a positive sense of who they are through learning that\u2019s personalised, connected and meaningful.</p>\n<br>\n<p>We start with what pupils 'can do' and work in close partnership with parents and families, and with a range of multi-disciplinary colleagues, to promote progress for all pupils.</p>\n<br>\n<p>Our approach is flexible and centred around each pupil\u2019s strengths, interests, and needs. We create a learning environment that encourages exploration, curiosity, perseverance, and resilience. Learning is immersive and meaningful, so that pupils develop communication life skills and have opportunities to practice and generalise this across different contexts.</p>\n<br>\n<p>Swiss Cottage places particular value on pupil health and wellbeing through a Positive Behaviour and trauma informed approach.</p><p><a href=\"https://swisscottage.camden.sch.uk/learning/curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -15030,15 +15027,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 1076,
+            "pupilsNum": 1108,
             "ethnicGroupsNum": 18,
             "languagesNum": 14,
-            "SENDPercent": 16.7,
-            "BMEPercent": 60.8,
+            "SENDPercent": 17.0,
+            "BMEPercent": 61.1,
             "disadvantagedPupilsPercent": 30.1,
-            "englishAdditionalLangPercent": 19.5,
-            "absencePercent": 5.4,
-            "persistentAbsenteesPercent": 13.5,
+            "englishAdditionalLangPercent": 16.6,
+            "absencePercent": 5.9,
+            "persistentAbsenteesPercent": 13.9,
             "specificLanguages": [
                 "Albanian/Shqip",
                 "Arabic",
@@ -15084,8 +15081,8 @@
             ],
             "qualifiedTeachersPercent": 97,
             "pupilAdultRatio": 12.6,
-            "financialReserves": "\u00a3479,200",
-            "changeYearReserves": "\u00a3237,200"
+            "financialReserves": "\u00a3598,400",
+            "changeYearReserves": "\u00a3119,300"
         },
         "curriculum": {
             "curriculumAim": "<p>CSG designs its curriculum around three core aims: to provide a strong grounding for all, through a broad mix of subjects at Key Stage 3 ensuring rich cultural capital and transferable skills; to build expertise, as specialist teachers deliver subject disciplines beyond specifications, fostering scholarly rigour and passion; and to inspire change-makers, by embedding social, political and philanthropic engagement so students leave as informed, socially responsible leaders.</p>\n<br>\n<p>In the Sixth Form, pupils enjoy a vastly broad curriculum, offering traditional A\u2011levels (including classics, philosophy, art history) & EPQs, alongside enrichment classes and high-profile lectures. This distinctive mix of academic challenge, cultural depth and real-world engagement\u2014rooted in the school\u2019s heritage\u2014equips young people to flourish at university and beyond.</p><p><a href=\"https://www.camdengirls.camden.sch.uk/page/?title=Curriculum&pid=18\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -15136,12 +15133,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024611_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024611_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 63.9 means The Camden School for Girls pupils averaged between a grade 6 and a grade 7 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 65.1 means The Camden School for Girls pupils averaged between a grade 6 and a grade 7 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024611_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024611_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -15396,15 +15393,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 1015,
+            "pupilsNum": 972,
             "ethnicGroupsNum": 19,
             "languagesNum": 18,
-            "SENDPercent": 17.4,
-            "BMEPercent": 84.9,
+            "SENDPercent": 14.9,
+            "BMEPercent": 85.2,
             "disadvantagedPupilsPercent": 49.3,
-            "englishAdditionalLangPercent": 45.9,
-            "absencePercent": 10.1,
-            "persistentAbsenteesPercent": 30.4,
+            "englishAdditionalLangPercent": 45.3,
+            "absencePercent": 9.0,
+            "persistentAbsenteesPercent": 26.3,
             "specificLanguages": [
                 "Albanian",
                 "Amharic",
@@ -15455,7 +15452,7 @@
             ],
             "qualifiedTeachersPercent": 97,
             "pupilAdultRatio": 11.7,
-            "financialReserves": "\u00a31,346,000",
+            "financialReserves": "\u00a31,064,000",
             "changeYearReserves": null
         },
         "curriculum": {
@@ -15502,12 +15499,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024000_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024000_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 45.9 means The UCL Academy pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 45.8 means The UCL Academy pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024000_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024000_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
@@ -15750,15 +15747,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 445,
+            "pupilsNum": 450,
             "ethnicGroupsNum": 9,
             "languagesNum": 13,
             "SENDPercent": 21.8,
-            "BMEPercent": 67.9,
+            "BMEPercent": 68.7,
             "disadvantagedPupilsPercent": 42.8,
-            "englishAdditionalLangPercent": 44.7,
-            "absencePercent": 5.4,
-            "persistentAbsenteesPercent": 12.0,
+            "englishAdditionalLangPercent": 45.3,
+            "absencePercent": 5.7,
+            "persistentAbsenteesPercent": 14.1,
             "specificLanguages": [
                 "English",
                 "Albanian /Shqip",
@@ -15792,8 +15789,8 @@
             ],
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 11.0,
-            "financialReserves": "\u00a3539,500",
-            "changeYearReserves": "-\u00a374,900"
+            "financialReserves": "\u00a3615,800",
+            "changeYearReserves": "\u00a376,300"
         },
         "curriculum": {
             "curriculumAim": "<p>Our ambitious curriculum aims to enable all children to flourish in their academic and personal development. It promotes deep understanding of knowledge, skills, and critical thinking, all underpinned by developing children\u2019s oracy skills.</p>\n<br>\n\n<p>Our curriculum is created with purpose and taught with passion. There is a strong emphasis on ethical purpose, through a global lens, with learning leading to collective action projects in our community.</p>\n<br>\n\n<p>In order to ensure our curriculum is current, relevant, and inspiring, we enrich learning through varied experiences and reciprocal partnerships with a range of educators, expert organisations, future employers, and creative networks.</p>\n<br>\n\n<p>At Torriano, we place a strong emphasis on creativity with a spotlight on performing and visual arts. We have an extensive and inclusive physical education provision, accessing many competitions and sporting festivals.</p>\n<br>\n\n<p>We offer an enriched curriculum where the children\u2019s heritage is valued and celebrated.</p><p><a href=\"https://torriano.camden.sch.uk/2022/05/10/curriculum-intent/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -16076,15 +16073,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 409,
+            "pupilsNum": 424,
             "ethnicGroupsNum": 12,
             "languagesNum": 10,
-            "SENDPercent": 19.3,
-            "BMEPercent": 73.1,
+            "SENDPercent": 21.5,
+            "BMEPercent": 76.7,
             "disadvantagedPupilsPercent": 45.6,
-            "englishAdditionalLangPercent": 46.0,
-            "absencePercent": 5.0,
-            "persistentAbsenteesPercent": 11.5,
+            "englishAdditionalLangPercent": 47.6,
+            "absencePercent": 4.5,
+            "persistentAbsenteesPercent": 10.4,
             "specificLanguages": [
                 "English",
                 "Arabic",
@@ -16119,8 +16116,8 @@
             ],
             "qualifiedTeachersPercent": 95,
             "pupilAdultRatio": 12.7,
-            "financialReserves": "\u00a3432,300",
-            "changeYearReserves": "\u00a311,700"
+            "financialReserves": "\u00a3496,500",
+            "changeYearReserves": "\u00a364,200"
         },
         "curriculum": {
             "curriculumAim": "<p>At WHPS, we provide a broad and balanced curriculum that develops the individual child according to their age and ability. Our curriculum is designed to:</p>\n\n<ol>\n    <li>Ensure the children have a broad, balanced, and secure knowledge and understanding of the world.</li>\n    <li>Ensure high levels of competence in the core subjects of English and maths.</li>\n    <li>Teach our pupils to live well in a diverse world, as confident, responsible citizens.</li>\n    <li>Teach our pupils to learn well and to love learning.</li>\n    <li>Teach our pupils how to lead happy, healthy, and constructive lives, in which they can aspire and experience success.</li>\n</ol><p><a href=\"https://www.westhampstead.camden.sch.uk/page/?title=OUR+CURRICULUM&pid=184\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -16136,12 +16133,12 @@
             "strengths": "temp"
         },
         "support": {
-            "childSafetyAndHappiness": "<p>At WHPS we are committed to providing a safe learning environment for the children that promotes their welfare and helps them to develop socially and emotionally so that they can make the most of their life chances. We do this by:</p>\n\n<ul>\n    <li>Providing pupils with opportunities to discuss issues and report problems affecting their safety and welfare</li>\n    <li>Following safe recruitment practices</li>\n    <li>Ensuring robust procedures for recognition and referral where there are welfare or child protection concerns</li>\n    <li>Monitoring and supporting pupils who are supported by child protection plans and contributing to the implementation of their plan</li>\n    <li>Raising awareness amongst staff of child protection issues and ensuring staff are equipped to deal with concerns</li>\n    <li>Teaching children to keep themselves safe and ensuring they know who to approach for help</li>\n    <li>Promoting partnership working with parents and professionals</li>\n</ul><p><a href=\"https://www.westhampstead.camden.sch.uk/page/?title=SAFEGUARDING&pid=146 \" target=\"_blank\" class=\"about__link\">Link to safeguarding policy</a></p>",
+            "childSafetyAndHappiness": "<p>At WHPS we are committed to providing a safe learning environment for the children that promotes their welfare and helps them to develop socially and emotionally so that they can make the most of their life chances. We do this by:</p>\n\n<ul>\n    <li>Providing pupils with opportunities to discuss issues and report problems affecting their safety and welfare</li>\n    <li>Following safe recruitment practices</li>\n    <li>Ensuring robust procedures for recognition and referral where there are welfare or child protection concerns</li>\n    <li>Monitoring and supporting pupils who are supported by child protection plans and contributing to the implementation of their plan</li>\n    <li>Raising awareness amongst staff of child protection issues and ensuring staff are equipped to deal with concerns</li>\n    <li>Teaching children to keep themselves safe and ensuring they know who to approach for help</li>\n    <li>Promoting partnership working with parents and professionals</li>\n</ul><p><a href=\"https://www.westhampstead.camden.sch.uk/page/?title=SAFEGUARDING&pid=146\t\" target=\"_blank\" class=\"about__link\">Link to safeguarding policy</a></p>",
             "bullyingProtection": "<p>The WHPS community recognises that bullying, especially if left unaddressed, can have a devastating effect on individuals; it can create a barrier to learning and have serious consequences for mental well-being. By effectively preventing and tackling bullying, our school provides a safe, disciplined environment where pupils are able to learn and fulfil their potential.</p>\n\n<p>At WHPS, we use the Jenny Mosley model of Golden Rules and Circle Time as a whole-school approach to enhance self-esteem, positive behaviour, and relationships within the school and beyond. All the children and adults are involved, and we hope that families, too, adopt the same approach.</p><p><a href=https://www.westhampstead.camden.sch.uk/attachments/download.asp?file=1234&type=pdf target=\"_blank\" class=\"about__link\">Link to anti-bullying policy</a></p>",
-            "attendanceManagement": "<p>We want to ensure that all pupils receive a full-time education to maximise opportunities for them to realise their potential. We foster an environment that enables and encourages all members of the school community to strive for excellence and enjoyment in education. For our children to gain the greatest benefit from their education, it is vital that they attend regularly and punctually.</p>\n\n<p>At WHPS, our objectives are to develop an ethos that demonstrates to children, parents/carers, and the wider community the importance of good attendance and punctuality. Regular and punctual attendance is essential for effective learning, and children should be at school, on time, every day that the school is open, unless the reason for the absence is unavoidable.</p>\n\n<p>We have a dedicated 'School Home Liaison Officer' who works closely with our families to offer support and connect them with wider services in the borough.</p><p><a href=\"https://www.westhampstead.camden.sch.uk/attachments/download.asp?file=597 \" target=\"_blank\" class=\"about__link\">Link to attendance policy</a></p>"
+            "attendanceManagement": "<p>We want to ensure that all pupils receive a full-time education to maximise opportunities for them to realise their potential. We foster an environment that enables and encourages all members of the school community to strive for excellence and enjoyment in education. For our children to gain the greatest benefit from their education, it is vital that they attend regularly and punctually.</p>\n\n<p>At WHPS, our objectives are to develop an ethos that demonstrates to children, parents/carers, and the wider community the importance of good attendance and punctuality. Regular and punctual attendance is essential for effective learning, and children should be at school, on time, every day that the school is open, unless the reason for the absence is unavoidable.</p>\n\n<p>We have a dedicated 'School Home Liaison Officer' who works closely with our families to offer support and connect them with wider services in the borough.</p><p><a href=\"https://www.westhampstead.camden.sch.uk/attachments/download.asp?file=597\t\" target=\"_blank\" class=\"about__link\">Link to attendance policy</a></p>"
         },
         "achievement": {
-            "academicChildSuccess": "<p>We are very proud of all our children\u2019s achievements, and in particular, the good progress they make while at West Hampstead Primary School. This is achieved through prioritising the continuous professional development of all our staff, no matter their level of experience or expertise. We have well-established, rigorous systems that ensure that all of our children achieve their maximum potential.</p>\n\n<p>Our children excel in the core subjects; however, as a school, we also make sure that we celebrate achievements in all areas. This may include great progress in PE, an exceptional piece of artwork, developing a real talent for music, or learning to care for others.</p><p><a href=\"https://www.westhampstead.camden.sch.uk/page/?title=OUR+CURRICULUM&pid=184 \" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
+            "academicChildSuccess": "<p>We are very proud of all our children\u2019s achievements, and in particular, the good progress they make while at West Hampstead Primary School. This is achieved through prioritising the continuous professional development of all our staff, no matter their level of experience or expertise. We have well-established, rigorous systems that ensure that all of our children achieve their maximum potential.</p>\n\n<p>Our children excel in the core subjects; however, as a school, we also make sure that we celebrate achievements in all areas. This may include great progress in PE, an exceptional piece of artwork, developing a real talent for music, or learning to care for others.</p><p><a href=\"https://www.westhampstead.camden.sch.uk/page/?title=OUR+CURRICULUM&pid=184\t\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
                     "chartTitle": "% Reaching expected standard in reading, writing & maths at end of primary (2025/26 provisional):",
@@ -16386,15 +16383,15 @@
             ]
         },
         "statistics": {
-            "pupilsNum": 817,
+            "pupilsNum": 771,
             "ethnicGroupsNum": 19,
             "languagesNum": 14,
-            "SENDPercent": 20.6,
-            "BMEPercent": 69.6,
+            "SENDPercent": 24.3,
+            "BMEPercent": 68.6,
             "disadvantagedPupilsPercent": 47.0,
-            "englishAdditionalLangPercent": 34.3,
-            "absencePercent": 11.2,
-            "persistentAbsenteesPercent": 34.2,
+            "englishAdditionalLangPercent": 31.1,
+            "absencePercent": 9.7,
+            "persistentAbsenteesPercent": 29.1,
             "specificLanguages": [
                 "Albanian/Shqip",
                 "Arabic",
@@ -16438,12 +16435,13 @@
                 "Moderate learning difficulty",
                 "Social, emotional and mental health",
                 "Speech, language and communication needs",
+                "Physical disability",
                 "Autistic spectrum disorder"
             ],
             "qualifiedTeachersPercent": null,
             "pupilAdultRatio": null,
-            "financialReserves": "\u00a3859,000",
-            "changeYearReserves": "\u00a3434,600"
+            "financialReserves": "\u00a3310,800",
+            "changeYearReserves": "-\u00a3548,200"
         },
         "curriculum": {
             "curriculumAim": "<p>At our school, we believe every student deserves an excellent education. Our teachers are subject experts who make learning engaging and accessible for all students. We offer a broad range of subjects and take pride in helping students achieve highly, particularly in core subjects like mathematics, English, science, languages, and humanities.</p>\n\n<p>Our teaching approach ensures students build their knowledge step by step, with regular opportunities to revisit and strengthen their understanding. Teachers carefully check what students have learned and quickly provide extra help if needed. This means no student falls behind.</p>\n\n<p>For sixth form students, we offer a wide choice of both academic A-levels and practical vocational courses. We understand that students develop at different rates, so we also provide foundation year courses to help students prepare for advanced study.</p>\n\n<p>We invest in training our teachers to support all students effectively, including those who need extra help. This means every student, regardless of their starting point, can succeed in their learning.</p><p><a href=\"https://www.williamellis.camden.sch.uk/learning-and-curriculum\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -16526,12 +16524,12 @@
                     "chartTitle": "Attainment 8 (2024/25 provisional):",
                     "chartImg": "../assets/imgs/charts/2024688_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024688_chart_ks4_att8.png",
-                    "chartDescription": "An Attainment 8 score of 48.1 means William Ellis pupils averaged just below a grade 5 across their eight best GCSE-level subjects."
+                    "chartDescription": "An Attainment 8 score of 43.8 means William Ellis pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
                 },
                 {
-                    "chartTitle": "",
-                    "chartImg": "",
-                    "chartComparationImg": "",
+                    "chartTitle": "Attainment 8 (over time):",
+                    "chartImg": "../assets/imgs/charts/2024688_chart_ks4_att8_overtime.png",
+                    "chartComparationImg": "../assets/imgs/charts/2024688_chart_ks4_att8_overtime_school_only.png",
                     "chartDescription": ""
                 }
             ],
