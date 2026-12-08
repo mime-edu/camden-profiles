@@ -640,7 +640,7 @@
             "academicChildSuccess": "<p>The curriculum is broad, challenging, and ambitious at every level. KS3 students study English, maths, and science throughout, and these are some of our best performing departments. We offer French, Spanish, and Latin, history, geography and RE, drama, dance, music, technology, art, and computer science. PE and Personal development are absolutely central.</p>\n\n<p>Quality first teaching from highly qualified staff includes signature pedagogies such as clear start and end of lessons routines, consolidation of key information, skilful questioning, and a focus on oracy and literacy.</p>\n\n<p>Extra funding supports students with targeted support through extra tuition. Parents receive termly progress reports and can contact teachers at any time (emails are on the website). Multiple homework clubs and extended library hours also support all students to succeed whatever their starting points.</p><p><a href=\"https://www.aclandburghley.camden.sch.uk/docs/information/pupil_premium_and_yr_7_catch_up/Pupil_Premium_Strategy_Document_Sept_2023.pdf\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024285_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024285_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 55.2 means Acland Burghley pupils averaged between a grade 5 and a grade 6 across their eight best GCSE-level subjects."
@@ -654,12 +654,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024285_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024285_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -2117,7 +2117,7 @@
         "isPrimary": true,
         "shortSlogan": "At Christ Church we all care, learn and work together for God and others.\u00a0",
         "descriptionTitle": "At Christ Church we all care, learn and work together for God and others.\u00a0",
-        "description": "<p>We are a happy, thriving, productive school and our behaviour for learning is excellent (the last three Ofsteds have told us so!). We are committed to ensuring your children learn well and feel safe, in an inclusive environment.</p>\n<br>\n<p>The children at our school say that they, \u2018Are happy and kept safe in school\u2019. They describe Christ Church as, \u2018One big family because everyone knows each other\u2019 Ofsted March 2022. They also say that they are brothers and sisters under the school roof. There is a great deal of learning, fun and laughter in the school and this includes the adults!</p>",
+        "description": "<p>Christ Church is a warm and loving community where every child is seen and known from the start.</p>\n<br>\n<p>The school\u2019s strengths in the Early Years and in Inclusion (both Ofsted \u201926) ensure that our children make excellent progress from their starting points, aided by strong working relationships with parents and carers. Our curriculum is ambitious and inclusive. It meets the needs of our wonderful children and sparks their curiosity.</p>\n<br>\n<p>Christ Church pupils benefit from our strong Personal Development and Wellbeing provision (Ofsted \u201926) and are equipped to flourish and actively contribute to the communities to which they belong.</p>",
         "schoolLogo": "../assets/imgs/school/2023327_logo.png",
         "ofstedLink": "http://www.ofsted.gov.uk/oxedu_providers/full/(urn)/100029",
         "churchLink": "https://www.cchurchnw1.camden.sch.uk/_site/data/files/4FAEE068A7F38C2006244630745B44C5.pdf",
@@ -2136,13 +2136,7 @@
         "prevYearCatchmentRadius": null,
         "postCode": "NW1 4BD",
         "facilities": [
-            "Breakfast Club",
-            " Learning Cabin",
-            " Large playground with trampoline",
-            " Class sets of Chrome Books and iPads",
-            " Single-storey and fully accessible",
-            " Place2Be counsellor",
-            " Access to Regent's Park and London's culture"
+            "Breakfast Club, Library, Enormous playground with a trampoline, Class sets of Chrome Books and iPads, Single-storey- fully accessible, Place2Be Counsellor, Access to Regent's Park"
         ],
         "activities": [
             "Athletics Club",
@@ -2153,14 +2147,15 @@
             "Art Club",
             "Afterschool learning boosters",
             "Minecraft Club",
-            "EYFS Cooking Club",
-            "Coding club",
-            "Chess club",
-            "Music club",
-            "Choir",
-            "After-school Club pick-up (PACE)"
+            "Cooking Club",
+            "Coding Club",
+            "Chess Club",
+            "Band Club",
+            "Senior and Junior Choir",
+            "After-school Club pick-up (PACE)",
+            "Drumming Club"
         ],
-        "admissionProcess": "<p>Camden Admissions allocates reception places via the pan-London admissions process. Specific information related to faith-based places can be found in our admissions policy. Applications for spaces in other year groups are made by applying directly to the school.</p>\n<br>\n<p>For more information, visit:</p>\n<p><a href=\"https://www.cchurchnw1.camden.sch.uk/page/?title=Admissions&amp;pid=33\" target=\"_blank\">https://www.cchurchnw1.camden.sch.uk/page/?title=Admissions&amp;pid=33</a></p>",
+        "admissionProcess": "<p>Reception places are allocated by Camden Admissions. Applications for spaces in other year groups are made by applying directly to the school.</p>\n<br>\n<p>For more information, visit: <a href=\"https://www.cchurchnw1.camden.sch.uk/page/?title=Admissions&pid=33\" target=\"_blank\">Christ Church Admissions</a></p>",
         "tabs": {
             "schoolViews": [
                 {
@@ -2169,9 +2164,9 @@
                 },
                 {
                     "type": "quote",
-                    "bgcolor": "#64007e",
-                    "text": "Pupils know how to find support and feel cared for and looked after. The introduction of \u2018trauma informed practice\u2019 has empowered staff to provide further personalised support for pupils and for one another. They speak of how they feel highly valued. One staff member described the school as a \u2018safe place to be\u2019 and another highlighted how the vision provides a sense of love. They welcome the open and compassionate school culture that considers their wellbeing and workload.",
-                    "author": "School Staff"
+                    "bgcolor": "#4764ff",
+                    "text": "Pupils know how to find support and feel cared for and looked after. The introduction of 'trauma informed practice' has empowered staff to provide further personalised support for pupils and for one another. They speak of how they feel highly valued. One staff member described the school as a 'safe space to be' and another highlighted how the vision provides a sense of love.",
+                    "author": "Teacher"
                 },
                 {
                     "type": "quote",
@@ -2182,26 +2177,32 @@
                 {
                     "type": "quote",
                     "bgcolor": "#93c467",
-                    "text": "The school goes above and beyond to prioritise the wellbeing of pupils and adults in its community. The desire to do good for others lies at its heart and promotes a culture of care, kindness and trust.",
+                    "text": "Pupils are proud to attend Christ Church School. \nPupils are polite and make a positive contribution to life in the school.",
                     "author": "Ofsted"
                 },
                 {
                     "type": "quote",
                     "bgcolor": "#93c467",
-                    "text": "Staff provide as many chances as they can for pupils to learn about and get involved in life beyond their immediate community. Pupils take part in a range of educational visits to different parts of London and beyond.",
+                    "text": "Children in the early years benefit from a calm, nurturing and purposeful learning environment. Children make an excellent start to their education in this high-quality early years provision. ",
                     "author": "Ofsted"
                 },
                 {
                     "type": "quote",
-                    "bgcolor": "#ed6c26",
-                    "text": "Everyone cares for each other and treats each other like a family so you feel really safe.",
-                    "author": "Child"
+                    "bgcolor": "#93c467",
+                    "text": "Pupils feel safe and are warmly welcomed into the school. Behaviour across the school is calm and orderly. All staff have high expectations of pupils\u2019 behaviour. They apply these expectations fairly and consistently. Bullying is rare. Staff deal with any incidents quickly. Relationships between staff and pupils are positive and respectful.",
+                    "author": "Ofsted"
                 },
                 {
                     "type": "quote",
-                    "bgcolor": "#ed6c26",
-                    "text": "They always find time for parents at the end of the day.",
-                    "author": "Child"
+                    "bgcolor": "#93c467",
+                    "text": "They arrive each morning with enthusiasm and are greeted warmly by staff who know them well. This helps pupils, including those who face barriers to their learning, feel safe, valued and ready to learn.",
+                    "author": "Ofsted"
+                },
+                {
+                    "type": "quote",
+                    "bgcolor": "#64007e",
+                    "text": "The school has a responsive and flexible partnership with parents.",
+                    "author": "SIAMS"
                 },
                 {
                     "type": "quote",
@@ -2211,39 +2212,45 @@
                 },
                 {
                     "type": "quote",
-                    "bgcolor": "#64007e",
-                    "text": "The school has a responsive and flexible partnership with parents",
-                    "author": "SIAMS"
-                },
-                {
-                    "type": "quote",
                     "bgcolor": "#93c467",
-                    "text": "Leaders have developed trusting partnerships with families.",
+                    "text": "Children in early years show high levels of independence, curiosity and fascination. They engage well with a rich, carefully planned environment that helps them to develop the key knowledge they need to be ready for Year 1.",
                     "author": "Ofsted"
                 },
                 {
                     "type": "quote",
                     "bgcolor": "#93c467",
-                    "text": "Leaders are proactive in getting pupils and their families the help they need.",
-                    "author": "Ofsted"
-                },
-                {
-                    "type": "quote",
-                    "bgcolor": "#93c467",
-                    "text": "Parents and carers commented on how leaders had gone above and beyond to help them in times of need.",
+                    "text": "Parents praise the sensitive and helpful support they receive and the progress their children make.",
                     "author": "Ofsted"
                 },
                 {
                     "type": "quote",
                     "bgcolor": "#ed6c26",
-                    "text": "I like it when we sit down with the whole school to do Collective Worship. I learn a lot.",
+                    "text": "Christ Church is special because we are one big school family and I know that there is always somebody there for me.",
+                    "author": "Child"
+                },
+                {
+                    "type": "quote",
+                    "bgcolor": "#e50059",
+                    "text": "Thank you for creating such a happy and supportive environment at school.  We are truly grateful for your dedication to fostering such positive learning experiences. Your commitment to nurturing our children's happiness has not gone unnoticed. Thank you for creating such a wonderful and joyful atmosphere. ",
+                    "author": "Parent"
+                },
+                {
+                    "type": "quote",
+                    "bgcolor": "#ed6c26",
+                    "text": "We go on brilliant trips. Last year we went to West Hampstead Town Hall to perform our spoken word project. \nNone of us had ever spoken or performed in a big theatre space like that. The whole project was really fun and spoken word teachers came in to show us how to perform really well. All of us became more confident.",
                     "author": "Child"
                 },
                 {
                     "type": "quote",
                     "bgcolor": "#ed6c26",
-                    "text": "We plan fun games at lunchtime like 'patball' and 'champ'.",
+                    "text": "One of our school values is thankfulness and we appreciate everything that the school does for us. Our teachers give us a good education and at Christ Church we love each other like brothers and sisters.",
                     "author": "Child"
+                },
+                {
+                    "type": "quote",
+                    "bgcolor": "#4764ff",
+                    "text": "Inclusion, and ensuring that barriers to learning are removed for children, has always been at the heart of our school\u2019s ethos and children make excellent progress from their starting points. We are so proud of our children, staff team and the wider community for everything thing they do to make this such an exciting and flourishing place to learn.",
+                    "author": "Teacher"
                 }
             ],
             "schoolPhotosUrls": [
@@ -2262,49 +2269,49 @@
                 {
                     "bgcolor": "#e50059",
                     "title": "School & community context",
-                    "description": "Pupils are happy and kept safe. They describe Christ Church as one big family because everyone knows each other. Pupils like the way that staff always make time to stop and hold conversations with them, This helps to make pupils feel valued and treated as individuals.",
+                    "description": "Christ Church children are proud to attend their school. It is an inclusive and exciting place to learn where all children are supported to feel a strong sense of safety and belonging. Staff carefully consider each pupil and work tirelessly to remove any barriers to learning.",
                     "link": "/schoolContext/index.html?schoolId=2023327"
                 },
                 {
                     "bgcolor": "#ed6c26",
                     "title": "Pupil support & wellbeing",
-                    "description": "Leaders provide a variety of opportunities to support pupils\u2019 emotional and mental health, including using the expertise of trained counsellors in school.",
+                    "description": "Every child is truly known and valued. We tailor support to match their individual dreams and potential. By thoughtfully removing any barriers to learning, we ensure every pupil feels safe, included, and empowered to fully join in and succeed.",
                     "link": "/support/index.html?schoolId=2023327"
                 },
                 {
                     "bgcolor": "#64007e",
                     "title": "SEND & inclusion",
-                    "description": "SEND pupils\u2019 needs are identified accurately, and they are supported to access the same learning as everyone else.",
+                    "description": "Every child deserves to thrive, and our inclusive approach celebrates each pupil\u2019s unique strengths. By spotting needs early and offering tailored support, we maintain high expectations so every child confidently accesses our exciting curriculum and reaches their full potential.",
                     "link": "/SEND/index.html?schoolId=2023327"
                 },
                 {
                     "bgcolor": "#93c467",
                     "title": "Pupils' achievement",
-                    "description": "Pupils enjoy working hard because they know that learning is important. They learn a wide range of subjects and achieve well. Pupils know that their teachers want the very best for them. Pupils rise to teachers\u2019 high expectations.",
+                    "description": "Children in early years show high levels of independence, curiosity and fascination. They engage well with a rich, carefully planned environment that helps them to develop the key knowledge they need to be ready for Year 1. \nPupils across the school are fully engaged in their lessons and approach them with interest and curiosity. They typically achieve well. ",
                     "link": "/achievement/index.html?schoolId=2023327"
                 },
                 {
                     "bgcolor": "#4764ff",
                     "title": "Curriculum, teaching & learning",
-                    "description": "Teachers check pupils\u2019 knowledge and understanding in lessons. They make sure that any gaps are quickly identified and addressed. Teachers work effectively with teaching assistants. Together, they regularly discuss and review how well pupils are learning.",
+                    "description": "Our thoughtfully designed curriculum sparks curiosity, helping every child thrive academically while building confidence for secondary school. Our vibrant personal development programme offers exciting, hands-on experiences that nurture your children\u2019s unique talents, character, and love of learning.",
                     "link": "/curriculum/index.html?schoolId=2023327"
                 }
             ],
             "schoolPriorities": [
                 {
                     "bgcolor": "#e50059",
-                    "title": "Teacher development",
-                    "description": "Embedding best practice & research-informed pedagogical strategies (clear modelling, scaffolding and raised expectations), through coaching and mentoring support for teachers."
+                    "title": "Disciplinary writing in History, Science & Geography",
+                    "description": "Translate good work in transcription and writing in English to wider curriculum areas."
                 },
                 {
                     "bgcolor": "#ed6c26",
-                    "title": "SEND provision",
-                    "description": "Enhance teaching practices and resources creating adaptations, so that pupils with SEND can engage meaningfully in lessons."
+                    "title": "PSHE - Equality and Diversity work",
+                    "description": "Embed the updated PSHE curriculum throughout all year groups, supporting equality and diversity work within the curriculum."
                 },
                 {
                     "bgcolor": "#4764ff",
-                    "title": "Leadership",
-                    "description": "Empower leaders at all levels to drive improvement across the school, rooted in a secure understanding of research and best practice, to secure high impact."
+                    "title": "Oracy - Every child to find their voice",
+                    "description": "Participate in programme to develop speaking skills so that children have oracy skills for performing, debating, presenting and explaining."
                 }
             ]
         },
@@ -2341,7 +2348,7 @@
             "changeYearReserves": "\u00a390,800"
         },
         "curriculum": {
-            "curriculumAim": "<p>We are proud of our rich, inclusive curriculum at Christ Church. Camden, London and the world are our classrooms and we aim to make good use of them! We are seeking to embrace all that God has created, to learn together and, as our vision statement says, care, learn and work together for God.</p>\n<br>\n<p>We want all our children to understand that through knowledge and learning they will expand their horizons. We aim to create a thirst in all our children to spread their wings and seek further knowledge in everything that they are interested in and are passionate about and to use this understanding for good.</p>\n<br>\n<p>We want them to learn all about themselves, their cultures, their community (past and present), their places of origin and to develop a sense of pride and understanding who they are as Camden, London and world citizens. We want the children to be proud of their British heritage and the associated values. This is also known as \u2018cultural capital\u2019.</p>\n<br>\n<p>We use our six Christian values, Creation, Community, Wisdom, Endurance, Thankfulness, Reconciliation to reinforce and enrich our teaching wherever applicable.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/page/?title=Curriculum&pid=8\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
+            "curriculumAim": "<p>We are proud of our rich, inclusive curriculum at Christ Church. Camden, London and the world are our classrooms and we aim to make good use of them! We are seeking to embrace all that God has created, to learn together and, as our vision statement says, care, learn and work together for God.</p>\n<br>\n<p>We want all our children to understand that through knowledge and learning they will expand their horizons. We aim to create a thirst in all our children to spread their wings and seek further knowledge in everything that they are interested in and are passionate about, and to use this understanding for good.</p>\n<br>\n<p>We want them to learn all about themselves, their cultures, their community (past and present), their places of origin and to develop a sense of pride and understanding of who they are as Camden, London and world citizens. We want the children to be proud of their British heritage and the associated values. This is also known as \u2018cultural capital\u2019.</p>\n<br>\n<p>We use our six Christian values \u2013 Creation, Community, Wisdom, Endurance, Thankfulness and Reconciliation \u2013 to reinforce and enrich our teaching wherever applicable.</p>",
             "curriculumStrengths": [
                 "Our plans in each subject have been carefully crafted by the class teachers and shared across school working groups for further input and ideas. They identify composite knowledge and skills and break them down into stimulating lessons to ensure progressive, layered knowledge acquisition across each Key Stage.",
                 "We are very mindful that good teaching is underpinned by the \u2018teach, recall, recall\u2019, philosophy so the children are given every opportunity to reinforce their leaning. One definition of learning, as cited in the Ofsted framework is, \u2018An alteration in long-term memory,\u2019 and this statement informs our practice.",
@@ -2354,12 +2361,12 @@
             "strengths": "temp"
         },
         "support": {
-            "childSafetyAndHappiness": "<p>We believe that effective learning takes place when children work in a purposeful and stimulating environment. The children at our school say that they, \u2018Are happy and kept safe in school\u2019. They describe Christ Church as, \u2018One big family because everyone knows each other.'</p>\n<br>\n<p>The school pedagogy follows Maslow\u2019s Hierarchy of Need for Learners. We aim to cater for each individual, taking particular account of any specific needs or abilities. We emphasise health and safety, enjoyment, and achievement, as well as the beginnings of responsibility for themselves and others.</p>\n<br>\n<p>We provide mental health support for all through our Place2Be counsellor, who is in school 2.5 days per week.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/attachments/download.asp?file=465&type=pdf\" target=\"_blank\" class=\"about__link\">Link to safeguarding policy</a></p>",
-            "bullyingProtection": "<p>We aim to promote good behaviour and make it clear that bullying, abuse or harassment of any kind will not be tolerated.</p>\n<br>\n<p>Our anti-bullying policy was produced by the whole school community and involved a series of meetings with the school council, teaching and support staff, parents and carers and governors. Our policy was informed by all of the relevant government guidance and, as such, it was evidence-based.</p>\n<br>\n<p>Incidents of bullying are rare here. When an issue does arise we aim to deal with it seriously and swiftly.</p><p><a href=https://www.cchurchnw1.camden.sch.uk/attachments/download.asp?file=537&type=pdf target=\"_blank\" class=\"about__link\">Link to anti-bullying policy</a></p>",
-            "attendanceManagement": "<p>Our children love coming to school because, as Ofsted stated, they \"feel safe and they feel listened to.\"</p>\n<br>\n<p>We value good attendance and punctuality, because our aim is to maximise the time that we have with the children and get the most out of the day.</p>\n<br>\n<p>The gates to the playground open at 8:50am and, once inside the classroom, they are all entitled to a buttered bagel as we are part of the Magic Breakfast scheme.</p>\n<br>\n<p>Where necessary, we support parents who need support with getting their child in to school and to understand the factors causing this.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/attachments/download.asp?file=509&type=pdf\" target=\"_blank\" class=\"about__link\">Link to attendance policy</a></p>"
+            "childSafetyAndHappiness": "<p>The children at our school say that they, \u2018are happy and kept safe in school\u2019. They describe Christ Church as, \u2018One big family because everyone knows each other.'</p>\n<br>\n<p>The school pedagogy follows Maslow\u2019s Hierarchy of Need for Learners. We aim to cater for each individual, taking particular account of any specific needs or abilities. We emphasise health and safety, enjoyment and achievement and the beginnings of responsibility for themselves and others.</p>\n<br>\n<p>We believe that effective learning takes place when children work in a purposeful and stimulating environment that supports a wide range of learning styles.</p>\n<br>\n<p>We provide mental health support for all through our Place2Be counsellor who is in school 2.5 days per week.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/attachments/download.asp?file=709&type=pdf\" target=\"_blank\" class=\"about__link\">Link to safeguarding policy</a></p>",
+            "bullyingProtection": "<p>We aim to promote good behaviour and make it clear that bullying, abuse or harassment of any kind will not be tolerated.</p>\n<br>\n<p>Our anti-bullying policy was produced by the whole school community and involved a series of meetings with the school council, teaching and support staff, parents and carers and governors. Our policy was informed by all of the relevant government guidance and, as such, it was evidence-based.</p>\n<br>\n<p>Incidents of bullying are rare here. When an issue does arise we aim to deal with it seriously and swiftly.</p><p><a href=https://www.cchurchnw1.camden.sch.uk/attachments/download.asp?file=650&type=pdf target=\"_blank\" class=\"about__link\">Link to anti-bullying policy</a></p>",
+            "attendanceManagement": "<p>Our children love coming to school because, as Ofsted stated, they \"feel safe and they feel listened to.\"</p>\n<br>\n<p>We value good attendance and punctuality, because our aim is to maximise the time that we have with the children and get the most out of the day.</p>\n<br>\n<p>Children are allowed to arrive at school from 08:50. Once inside the classroom, they are all entitled to a buttered bagel as we are part of the Magic Breakfast scheme. They complete a short task until the register is taken at 9:00 (Soft Start).</p>\n<br>\n<p>Where necessary, we support parents who need help with getting their child into school and understanding the factors causing this.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/attachments/download.asp?file=509&type=pdf\" target=\"_blank\" class=\"about__link\">Link to attendance policy</a></p>"
         },
         "achievement": {
-            "academicChildSuccess": "<p>The school's approach is that children's basic needs must be met in order for them to be ready to learn. We are proud to offer 'Magic Breakfast' to all pupils.</p>\n<br>\n<p>We believe that effective learning takes place when children work in a purposeful and stimulating environment. We cater for each individual, taking particular account of any specific needs or abilities. We emphasise achievement and enjoyment, whilst developing children's understanding of responsibility for themselves and others.</p>\n<br>\n<p>Mutual respect between adults and children promotes excellent behaviour and well-developed social skills. Teachers give children opportunities to gain knowledge in small steps and then to recall and apply this so that the new learning 'sticks'. With this approach, we seek to achieve high academic standards.</p>",
+            "academicChildSuccess": "<p>The school pedagogy follows Maslow\u2019s Hierarchy of Need for Learners and then implements Direct Instruction to teach the children.</p>\n<br>\n<p>\u201cWe aim to cater for each individual, taking particular account of any specific needs or abilities. We emphasise health and safety, enjoyment and achievement and the beginnings of responsibility for themselves and others.</p>\n<br>\n<p>We believe that effective learning takes place when children work in a purposeful and stimulating environment that supports a wide range of learning styles.</p>\n<br>\n<p>Mutual respect between adults and children promotes excellent behaviour and well developed social skills. With this approach we seek to achieve high academic standards.\u201d</p>",
             "chartsPerform": [
                 {
                     "chartTitle": "% Reaching expected standard in reading, writing & maths at end of primary (2025/26 provisional):",
@@ -2386,11 +2393,11 @@
                     "chartDescription": null
                 }
             ],
-            "wherePupilsGoAfter": "<p>The school has a very successful track record of acquiring full bursaries and scholarships for high attaining, disadvantaged children. The school funds tutoring and applications to some prestigious Independent and boarding schools.</p>\n<br>\n<p>The school has a wide-ranging enrichment programme, to ensure that all children have opportunities to learn about a breadth of careers and fields of study. This includes trips to central London places of interest and participation in Careers Events run by Camden Council.</p>"
+            "wherePupilsGoAfter": "<p>The school has a very successful track record of acquiring full bursaries and scholarships for abler, disadvantaged children. The school funds tutoring and applications to some prestigious independent and boarding schools.</p>\n<br>\n<p>The school has a wide-ranging enrichment programme to ensure that all children have opportunities to learn about a breadth of careers and fields of study. This includes trips to central London places of interest and participation in Careers Events run by Camden Council.</p>"
         },
         "SEND": {
-            "sendSupportInfo": "<p>Knowing and caring for all pupils is key to our vision and work. For pupils with special educational needs or disabilities, our SENDco and Class teachers work closely with families and external professionals to ensure we are clear about their needs.</p>\n<br>\n<p>From this, we follow the Assess, Plan, Do, Review model, implementing clear, achievable, yet ambitious targets for children, dependent upon their starting points. We celebrate their progress and provide a broad and balanced curriculum.</p>\n<br>\n<p>For many children, high-quality teaching delivered by a teacher provides appropriate challenge and scaffolding through adaptive teaching strategies. For other children, a high level of support may be required, including small-group work, one-to-one support, or external provision and support.</p>\n<br>\n<p>We provide training for all our Teaching Assistants who work with children with particular SENDs, for example, those who are below age-related expected progress in communication, reading, and numeracy. We provide specialist training for Teachers and Teaching Assistants who support children with the most complex needs - for example, Cerebral Palsy, Visual Impairment, and Autism. This training is sourced from Camden TDC, Swiss Cottage, PLSS and Health professionals.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/_site/data/files/users/18650CDFC3B0543F8DB4D400545DBC6C.pdf?pid=6\" target=\"_blank\" class=\"about__link\">Link to SEND policy</a></p>",
-            "inclusivePracticeInfo": "<p>We know that high quality teaching and well-matched support will make a big difference to the progress of children with SEND.</p>\n<br>\n<p>Making sure that this happens in all classrooms is one of the most important things that our school leaders do. We make sure that all Teachers and Teaching Assistants have a clear understanding of the learning needs of the children in their class. Christ Church school leaders \u2013 including the SENDCO - work with teachers and support staff to provide effective teaching and support for children with SEND in a variety of ways. These include:</p>\n<ul>\n  <li>Making available specialist equipment and digital technology to support access and participation in learning</li>\n  <li>Adapting the environment to ensure all pupils are included.</li>\n</ul>\n<br>\n<p>We help all children to develop their skills as learners \u2013 and to persevere when they find learning difficult.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/page/?title=Inclusion+and+SEND&pid=71\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
+            "sendSupportInfo": "<p>We provide training for all of our Teaching Assistants who are working with children with particular SENDs, for example, slow progress in communication, reading and number.</p>\n<br>\n<p>We provide specialist training for Teachers and Teaching Assistants who support children with the most complex needs, for example Cerebral Palsy, Visual Impairment and Autism.</p>\n<br>\n<p>This training is sourced from Camden TDC, Swiss Cottage, PLSS and health professionals.</p><p><a href=\"https://www.cchurchnw1.camden.sch.uk/_site/data/files/users/18650CDFC3B0543F8DB4D400545DBC6C.pdf?pid=6\" target=\"_blank\" class=\"about__link\">Link to SEND policy</a></p>",
+            "inclusivePracticeInfo": "We know that high quality teaching and well-matched support will make a big difference to the progress of children with SEND.\nMaking sure that this happens in all classrooms is one of the most important things that our school leaders do. We make sure that all Teachers and Teaching Assistants have a clear understanding of the learning needs of the children in their class. Christ Church school leaders \u2013 including the SENDCO - work with teachers and support staff to provide effective teaching and support for children with SEND in a variety of ways. These include:\nMaking available specialist equipment and digital technology to support access and participation in learning\nAdapting the environment to ensure all pupils are included.\nWe help all children to develop their skills as learners \u2013 and to persevere when they find learning difficult.<p><a href=\"https://www.cchurchnw1.camden.sch.uk/page/?title=Ofsted&pid=27\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
         }
     },
     {
@@ -5327,7 +5334,7 @@
             "academicChildSuccess": "<p>At Hampstead School, we champion academic success for all pupils through a holistic approach. Our dedicated and passionate teachers tailor learning experiences to individual needs, ensuring each student receives the support they need to thrive. We foster a nurturing environment where students feel safe, valued, and motivated to excel. This is supported by a comprehensive Behaviour for Learning Policy.</p>\n<br>\n<p>Our curriculum is robust, engaging, and inclusive, emphasising critical thinking, creativity, and real-world application. We offer a wide range of extracurricular activities, from sports to arts, to help students discover and develop their passions.</p>\n<br>\n<p>Regular assessments and feedback ensure continuous improvement, while our strong home-school partnerships involve parents in their child\u2019s learning journey. Through personalised learning plans, we address diverse learning styles and needs, promoting both academic and personal growth. Together, we build a community where every student can reach their full potential.</p><p><a href=\"https://www.hampsteadschool.org.uk/_site/data/files/policies/2021/0B5F50AE7A6C4667AB75E8732FB809C7.pdf\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024275_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024275_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 38.4 means Hampstead pupils averaged just below a grade 4 across their eight best GCSE-level subjects."
@@ -5341,12 +5348,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024275_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024275_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -5903,7 +5910,7 @@
             "academicChildSuccess": "<p>At our school, we are committed to helping every student reach their full potential through an ambitious, supportive, and inclusive approach to learning. Academic success at Haverstock is achieved by:</p>\n\n<p><strong>Quality First Teaching (QFT)</strong> in every subject, every lesson. QFT involves delivering high-quality, inclusive instruction to ensure that every student\u2014regardless of their starting point\u2014receives the support, challenge, and engagement needed to excel.</p>\n\n<p><strong>Regular feedback:</strong> Teachers will check understanding every lesson via a range of strategies, enabling them to monitor each student\u2019s progress, and provide constructive feedback which leads to improvement.</p>\n\n<p><strong>High Expectations & Standards:</strong> The Haverstock pillars (excellent attendance, high quality homework completion, and co-curricular involvement) promote the behaviours that research tells us leads to students realising their full academic potential. Our high expectations and standards ensure that students feel safe, respected, and supported. This allows them to focus on learning without distraction, knowing they are part of a stable, encouraging community.</p>\n\n<p><strong>Parental Involvement:</strong> We believe that collaboration with families is key to academic success. Through regular communication, bespoke events, information sharing, and resources, we empower parents to support their children\u2019s learning journey at home.</p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024104_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024104_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 39.6 means Haverstock pupils averaged just below a grade 4 across their eight best GCSE-level subjects."
@@ -5917,12 +5924,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024104_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024104_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -6686,7 +6693,7 @@
             "qualifiedTeachersPercent": 92,
             "pupilAdultRatio": 10.9,
             "financialReserves": "\u00a3156,200",
-            "changeYearReserves": "\u00a319,300"
+            "changeYearReserves": "19300"
         },
         "curriculum": {
             "curriculumAim": "<p>It is our intention to provide a broad, inspiring and inclusive curriculum that ensures all children have a wide range of opportunities to explore, question and deepen their thinking over time. Subjects are taught as distinct disciplines that are knowledge-rich and sequenced meaningfully so that, as children move up through the school, they consolidate and develop their subject-specific knowledge over time.</p>\n<br>\n\n<p>Learning is brought to life by making it memorable and engaging, both in the classroom and beyond. We believe that working with drama, art, music and sporting specialists through whole-school projects, performances and competitions enhances our curriculum. These creative, cultural and sporting activities symbolise the holistic and inclusive view of education that runs through our school, with the development of the whole child driving all that we do.</p>\n<br>\n\n<p>Our curriculum supports our children in becoming: caring citizens who show care to each other, the local community and wider world and who know how their actions can help others; courageous communicators who ask questions, speak knowledgeably, extend their vocabulary, take risks, learn from their mistakes and challenge themselves through new experiences; co-operative learners who work well together, negotiate and compromise, share ideas, listen to and support one another.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/parents/day-to-day/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -6737,8 +6744,8 @@
             "wherePupilsGoAfter": "<p>Our ambitious expectations for academic success aim to equip pupils for the knowledge, skills and self-belief that will lead to continued success. Children are taught how to show care, courage and co-operation for themselves as learners and for all, both in school and beyond.</p>\n<br>\n\n<p>It is our intention that children learn how these key attributes have to be carried on in their lives as they grow and that they will positively impact their future outcomes.</p>"
         },
         "SEND": {
-            "sendSupportInfo": "<p>Staff work closely with children, parents/carers and professionals to develop opportunities for all learners. We know that the earlier we identify special educational needs and provide support, the more successful children will be over time. We work closely with Camden SEND specialists to provide expert support and resources so as to enable all children to reach their full potential.</p>\n<br>\n\n<p>Our staff have regular training on meeting the needs of SEND learners and we are a trauma-informed school. We continuously review and adapt our environment and our offer so as to meet the needs of the children in our care. At HTSS, we actively involve parents in the planning and reviewing of progress of our children with SEND; we know that parents are the first educators of their child \u2013 we need their knowledge to plan effectively.</p>\n<br>\n\n<p>Parents and carers of children with SEND talk about how much their child \u2018enjoys school\u2019 and that Holy Trinity and S. Silas is the \u2018best environment\u2019 for their child. Many parents/carers of children with SEND talk of the \u2018dedication and care of all the staff in the school\u2019 and feel \u2018continually supported\u2019 by the school.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Inclusion-and-SEND-Policy-24.25.pdf\" target=\"_blank\" class=\"about__link\">Link to SEND policy</a></p>",
-            "inclusivePracticeInfo": "<p>At our school, we want to know all our children and their families, so we prioritise building strong and trusting relationships. We see each child as being unique and of equal value and therefore ensure the support and care we offer enables every child to be successful.</p>\n<br>\n\n<p>We have a learning environment where all children feel welcome throughout the school day. We intend that our curriculum supports teachers in delivering engaging and motivating lessons both within the classroom as well as in the wider community, giving children a wide range of trips and experiences in our vibrant city and beyond.</p>\n<br>\n\n<p>We know that the opportunities we afford through our creative arts experiences and practices raise the aspirations of all children, helping them believe that anything is possible for anyone.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/our-school/school-policy/sen-information-report/\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
+            "sendSupportInfo": "<p>Staff work closely with children, parents/carers and professionals to develop opportunities for all learners. We know that the earlier we identify special educational needs and provide support, the more successful children will be over time. We work closely with Camden SEND specialists to provide expert support and resources so as to enable all children to reach their full potential.</p>\n<br>\n\n<p>Our staff have regular training on meeting the needs of SEND learners and we are a trauma-informed school. We continuously review and adapt our environment and our offer so as to meet the needs of the children in our care. At HTSS, we actively involve parents in the planning and reviewing of progress of our children with SEND; we know that parents are the first educators of their child \u2013 we need their knowledge to plan effectively.</p>\n<br>\n\n<p>Parents and carers of children with SEND talk about how much their child \u2018enjoys school\u2019 and that Holy Trinity and S. Silas is the \u2018best environment\u2019 for their child. Many parents/carers of children with SEND talk of the \u2018dedication and care of all the staff in the school\u2019 and feel \u2018continually supported\u2019 by the school.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/our-school/school-policy/sen-information-report/\" target=\"_blank\" class=\"about__link\">Link to SEND policy</a></p>",
+            "inclusivePracticeInfo": "<p>At our school, we want to know all our children and their families, so we prioritise building strong and trusting relationships. We see each child as being unique and of equal value and therefore ensure the support and care we offer enables every child to be successful.</p>\n<br>\n\n<p>We have a learning environment where all children feel welcome throughout the school day. We intend that our curriculum supports teachers in delivering engaging and motivating lessons both within the classroom as well as in the wider community, giving children a wide range of trips and experiences in our vibrant city and beyond.</p>\n<br>\n\n<p>We know that the opportunities we afford through our creative arts experiences and practices raise the aspirations of all children, helping them believe that anything is possible for anyone.</p><p><a href=\"https://www.holytrinitynw1.camden.sch.uk/site/wp-content/uploads/Inclusion-and-SEND-Policy-24.25.pdf\" target=\"_blank\" class=\"about__link\">Link to inclusive practice policy</a></p>"
         }
     },
     {
@@ -8277,7 +8284,7 @@
             "academicChildSuccess": "<p>Our curriculum is summarised as \"the pursuit of excellence and care for others.\" We achieve this by creating an environment where everyone flourishes.</p>\n\n<p>Excellent teaching is the greatest driver for student success, so we invest in our staff with personalised coaching and opportunities to engage in professional networks to share expertise. Our approach is based on excellent subject knowledge and careful curriculum planning. Teachers present new information in small steps, check for understanding, and adapt their teaching, focusing on areas for development.</p>\n\n<p>Assessments allow us to check where students are on their learning journey, and what they need to do next. Frequent low-stakes quizzing improves long-term memory and builds resilience. Students are taught that clear routines for learning are also a route to success.</p>\n\n<p>Our students are motivated to behave well because they know that paying attention, thinking hard, and full participation are key elements to learning.</p><p><a href=\"https://www.lasainteunion.org.uk/School-Policies/\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2025401_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2025401_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 54.4 means La Sainte Union pupils averaged between a grade 5 and a grade 6 across their eight best GCSE-level subjects."
@@ -8291,12 +8298,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2025401_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2025401_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -8621,7 +8628,7 @@
             "academicChildSuccess": "<p>At MF, we believe that academic success is reliant upon all working together: parents, pupils, and staff. We do not allow poor behaviour to impact on learning. As is common across most schools, we encourage pupils to take responsibility for their learning by arriving on time, fully equipped, and ready to engage.</p>\n\n<p>It is this last area that is a key focus for us; we want our pupils to be proactive in taking ownership of their learning by:</p>\n\n<ul>\n  <li>Responding to feedback on their marked work and in lessons</li>\n  <li>Completing independent learning</li>\n  <li>Seeking support when they are struggling</li>\n</ul>\n\n<p>We ask parents to work with us to achieve these goals.</p>\n\n<p>Our staff have strong subject knowledge and are adept at providing clear explanations and identifying gaps in prior learning. A more consistent approach to checking for understanding is a target area for our staff.</p><p><a href=\"https://www.mariafidelis.camden.sch.uk/page/?title=Key+Policies&pid=58\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024652_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024652_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 46.1 means Maria Fidelis pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
@@ -8635,12 +8642,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024652_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024652_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -9810,7 +9817,7 @@
             "academicChildSuccess": "<p>Students are taught by excellent subject specialists who go the extra mile to support them to succeed. They trust that through the excellent teaching, curriculum planning, care and support they receive, they will fulfil their potential at Parli.</p>\n\n<p>Students are encouraged to appreciate the value of making mistakes whilst learning and in response to feedback they 'craft' to achieve excellence.</p>\n\n<p>We have a sustained track record of supporting students to achieve top grades (47% of grades were at 7-9 in 2026). Our Challenge for All strategy is based on the principle that all students should be stretched and enabled to achieve these competitive high grades.</p>\n\n<p>All students are enabled to achieve their personal best. Our Progress 8 score places Parliament Hill in the top 10% of schools. Pupils achieve over half a grade higher in each qualification on average, compared to similar pupils across the country. Our approach is inclusive with responsive teaching that is adapted so that everybody is able to achieve their personal best and experience success. Regardless of their starting points all students are enable to make excellent progress.</p><p><a href=\"https://www.parliamenthill.camden.sch.uk/Students/Expectations/\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024166_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024166_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 58.6 means Parliament Hill pupils averaged just below a grade 6 across their eight best GCSE-level subjects."
@@ -9824,12 +9831,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024166_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024166_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -10069,7 +10076,7 @@
             "qualifiedTeachersPercent": 100,
             "pupilAdultRatio": 8.7,
             "financialReserves": "\u00a3167,900",
-            "changeYearReserves": "\u00a397,200"
+            "changeYearReserves": "97200"
         },
         "curriculum": {
             "curriculumAim": "<p>The aim of our curriculum is to produce happy, creative, confident and successful children who are ready for the next stage of their education. We want our children to leave us as lifelong learners with excellent maths and English skills and a broad knowledge of the arts, sciences, humanities and wider curriculum.</p>\n\n<p>We work hard to forge links with local museums and places of interest whilst also making sure that our pupils give back to the community.</p><p><a href=\"https://www.primrosehill.camden.sch.uk/school-information/curriculum/\" target=\"_blank\" class=\"about__link\">Link to curriculum details</a></p>",
@@ -10419,7 +10426,7 @@
             "academicChildSuccess": "<p>We are proud of our team of dedicated staff who provide an inspiring, structured and supportive learning environment, in which every student is challenged to realise their full potential and encouraged to be ambitious for their futures. We have high expectations for our students and expect them to come to school prepared to learn.</p>\n\n<p>We know that when our students adhere to our code of conduct, they are successful in their learning. Our code is summarised by our students:</p>\n\n<ul>\n  <li><b>R</b>respectful to everyone</li>\n  <li><b>E</b>engaged in learning</li>\n  <li><b>G</b>rowing through challenges and new opportunities</li>\n  <li><b>E</b>excellence from ourselves and others</li>\n  <li><b>N</b>eat and well presented</li>\n  <li><b>T</b>ruthful and acting with integrity</li>\n</ul>\n<br><p><a href=\"https://www.regenthighschool.org.uk/About/Our-ethos/\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024196_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024196_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 44.3 means Regent High pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
@@ -10433,12 +10440,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024196_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024196_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -15130,7 +15137,7 @@
             "academicChildSuccess": "<p>CSG combines exceptional teaching, a rigorous and broad curriculum, and personalised support to raise every student\u2019s achievement. Teachers are subject specialists who use evidence-informed strategies, tailored feedback, and regular progress checks to identify learning gaps and adjust instruction accordingly. Class sizes, especially in Years 12\u201313, are kept small, enabling close attention and academic challenge.</p>\n<br>\n<p>Comprehensive assessment systems\u2014progress checks, profiling, and departmental targets\u2014ensure clear benchmarks and pathways for improvement. Robust Sixth Form teaching fosters high standards, creativity and independence; consistent monitoring of academic performance supports aspirational destinations. Assessment data guides tailored interventions for disadvantaged and SEND students, ensuring equity.</p>\n<br>\n<p>The result is outstanding outcomes: in 2024, 54% of GCSEs were graded 9\u20137 (national 22%), and 78% of A\u2011levels were A*\u2013B, with 78% of leavers going on to Russell Group universities.</p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024611_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024611_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 65.1 means The Camden School for Girls pupils averaged between a grade 6 and a grade 7 across their eight best GCSE-level subjects."
@@ -15144,12 +15151,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024611_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024611_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -15452,7 +15459,7 @@
             ],
             "qualifiedTeachersPercent": 97,
             "pupilAdultRatio": 11.7,
-            "financialReserves": "\u00a31,064,000",
+            "financialReserves": "1064000",
             "changeYearReserves": null
         },
         "curriculum": {
@@ -15496,7 +15503,7 @@
             "academicChildSuccess": "<p>\"The school has high aspirations for pupils' academic achievement.\" (Ofsted, 2024)</p>\n\n<p>Our curriculum is inclusive, and we ensure staff and students have positive relationships which enable students to focus on their learning. Teachers have dedicated time for training and collaborative planning, meaning lessons are high quality.</p>\n\n<p>Our tracking of academic achievement and progress is detailed and meaningful. Parents receive written reports three times each year. Where students need extra support, we have a range of interventions they are given.</p>\n\n<p>Every lesson at the Academy features a focus on authentic challenge, collaboration, and feedback, which ensures no child is left behind.</p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024000_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024000_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 45.8 means The UCL Academy pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
@@ -15510,12 +15517,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024000_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024000_chart_ks5_dest.png",
                     "chartDescription": null
                 }
@@ -16521,7 +16528,7 @@
             "academicChildSuccess": "<p>We ensure academic success through a comprehensive and carefully structured approach. Our curriculum is knowledge-embedded, building systematically on key ideas and content while developing essential skills across all subjects. We recognize that academic success extends beyond timetabled lessons, encompassing clubs, activities, and educational visits.</p>\n\n<p>We pay particular attention to disadvantaged students, ensuring they have access to enriching experiences that build cultural capital. Our curriculum planning specifically addresses equity, providing all students with comparable opportunities for growth and development.</p>\n\n<p>Each subject area follows a clear \"Single Attainment Target\" framework, with explicit assessment criteria and curriculum mapping to track progress. We integrate reading, writing, speaking, and listening skills development across all subjects, with targeted interventions where needed.</p>\n\n<p>For post-16 students, our partnership with the LaSWAP consortium offers extensive and flexible study options, maintaining strong educational support throughout their academic journey.</p><p><a href=\"https://www.williamellis.camden.sch.uk/about-us/policies-and-documents\" target=\"_blank\" class=\"about__link\">Link to teaching and learning policy</a></p>",
             "chartsPerform": [
                 {
-                    "chartTitle": "Attainment 8 (2024/25 provisional):",
+                    "chartTitle": "Attainment 8 (2025/26 provisional):",
                     "chartImg": "../assets/imgs/charts/2024688_chart_ks4_att8.png",
                     "chartComparationImg": "../assets/imgs/charts/2024688_chart_ks4_att8.png",
                     "chartDescription": "An Attainment 8 score of 43.8 means William Ellis pupils averaged between a grade 4 and a grade 5 across their eight best GCSE-level subjects."
@@ -16535,12 +16542,12 @@
             ],
             "chartsProm": [
                 {
-                    "chartTitle": "After Key Stage 4 (2023/24):",
+                    "chartTitle": "After Key Stage 4 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024688_chart_ks4_dest.png",
                     "chartDescription": null
                 },
                 {
-                    "chartTitle": "After Key Stage 5 (2023/24):",
+                    "chartTitle": "After Key Stage 5 (2024/25):",
                     "chartImg": "../assets/imgs/charts/2024688_chart_ks5_dest.png",
                     "chartDescription": null
                 }
